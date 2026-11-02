@@ -3,7 +3,7 @@ import type { SkillCategory } from "../types";
 
 const pt: SkillCategory[] = [
   {
-    title: "Linguagens de ProgramaÃ§Ã£o",
+    title: "Linguagens de Programação",
     skills: [
       { name: "TypeScript", icon: "/img-home/icon-skills/hard-skills/typescript.svg", level: "advanced" },
       { name: "JavaScript", icon: "/img-home/icon-skills/hard-skills/javascript.png", level: "advanced" },
