@@ -3,6 +3,16 @@ import type { Project } from "../types";
 
 const pt: Project[] = [
   {
+    title: "Argus - Scanner de Malware",
+    category: "frontend",
+    image: "/img-home/project/front-end/argus.jpg",
+    description:
+      "Frontend interativo do Argus, scanner de malware local. Apresenta o pipeline de análise em tempo real, com simulação das etapas de recebimento, verificação e diagnóstico, além de vídeo demonstrativo do funcionamento.",
+    tech: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
+    demo: "https://www.youtube.com/watch?v=KzQmiNRJf60",
+    github: "https://github.com/rhyan05/argus-front",
+  },
+  {
     title: "Apple Shop Clone",
     category: "frontend",
     image: "/img-home/project/front-end/apple-shop.png",
@@ -82,6 +92,16 @@ const pt: Project[] = [
 ];
 
 const en: Project[] = [
+  {
+    title: "Argus - Malware Scanner",
+    category: "frontend",
+    image: "/img-home/project/front-end/argus.jpg",
+    description:
+      "Interactive frontend for Argus, a local malware scanner. It presents the analysis pipeline in real time, simulating intake, verification and diagnosis stages, plus a video walkthrough of the tool in action.",
+    tech: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
+    demo: "https://www.youtube.com/watch?v=KzQmiNRJf60",
+    github: "https://github.com/rhyan05/argus-front",
+  },
   {
     title: "Apple Shop Clone",
     category: "frontend",

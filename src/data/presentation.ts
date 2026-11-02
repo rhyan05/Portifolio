@@ -102,6 +102,8 @@ const projectAccents: Record<ProjectCategory, Accent> = {
 
 const projectSummaries: Record<Lang, Record<string, string>> = {
   pt: {
+    "Argus - Scanner de Malware":
+      "Frontend do scanner local Argus, com pipeline de análise simulado e vídeo demonstrativo.",
     "Apple Shop Clone":
       "Clone responsivo da Apple Shop, com fidelidade visual e experiência em diferentes dispositivos.",
     "Meteora E-commerce":
@@ -120,6 +122,8 @@ const projectSummaries: Record<Lang, Record<string, string>> = {
       "Estudos de ML com Scikit-learn e Pandas, incluindo classificação de dados médicos.",
   },
   en: {
+    "Argus - Malware Scanner":
+      "Frontend for the Argus local scanner, with a simulated analysis pipeline and video walkthrough.",
     "Apple Shop Clone":
       "Responsive Apple Shop clone with visual fidelity and a great experience across devices.",
     "Meteora E-commerce":
