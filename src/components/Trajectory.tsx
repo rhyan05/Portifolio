@@ -136,7 +136,7 @@ export function Trajectory() {
           </div>
         </div>
 
-        <div className="mt-12 text-center" data-reveal>
+        <div className="mt-12 text-center">
           <a
             href="#apresentacao"
             className="btn btn-primary bg-gradient-to-r from-mint via-mint-strong to-mint text-[1.05rem] font-bold shadow-[0_0_36px_-6px_rgba(46,242,182,0.95)] ring-2 ring-mint-strong/60 hover:scale-[1.03]"
