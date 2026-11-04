@@ -11,16 +11,16 @@
       "cv.competencies.title": "Competências",
       "cv.competencies.fullstack": "Full Stack",
       "cv.competencies.fullstackValue":
-        "React, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Bootstrap, Figma",
+        "React, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Bootstrap, Vite, Figma, Canva",
       "cv.competencies.backend": "Back-end",
       "cv.competencies.backendValue":
-        "Python, Node.js, PHP, APIs REST, MongoDB, MySQL, SQL",
+        "Python, Node.js, PHP, Go, Rust, FastAPI, Django, APIs REST, MongoDB, MySQL, PostgreSQL, SQLite, Elasticsearch, SQL",
       "cv.competencies.devops": "DevOps & Cloud",
       "cv.competencies.devopsValue":
-        "Docker, Docker Compose, GitHub Actions, CI/CD, Azure, Google Cloud",
+        "Docker, Docker Compose, Kubernetes, Cloud Run, Linux, n8n, GitHub Actions, CI/CD, AWS, Azure, Google Cloud",
       "cv.competencies.quality": "Qualidade",
       "cv.competencies.qualityValue":
-        "Git/GitHub, code review, QA, Scrum, Kanban, documentação técnica",
+        "Git/GitHub, code review, QA (Garantia da Qualidade), Scrum, Kanban, Jira, Microsoft Teams, Insomnia, Postman, documentação técnica",
       "cv.experience.title": "Experiência profissional",
       "cv.revio.title":
         "REVIO Tecnologia <span>· Desenvolvedor Full Stack</span>",
@@ -82,7 +82,7 @@
         "Português — nativo · Inglês — avançado · Espanhol — básico",
       "cv.skills.title": "Habilidades",
       "cv.skills.text":
-        "HTML | CSS | JavaScript | TypeScript | React | Node.js | Python | PHP | MySQL | SQL | Azure | Google Cloud Console | CI/CD | Versionamento | Metodologias Ágeis | Back4App | Microsoft Office | Suporte Técnico | Automação | Desenvolvimento Back-end | Visão Crítica | Fluxogramas | Identificação de Padrões",
+        "HTML | CSS | JavaScript | TypeScript | React | Node.js | Python | PHP | Go | Rust | FastAPI | Django | Vite | MySQL | PostgreSQL | SQLite | SQL | Elasticsearch | AWS | Azure | Google Cloud | Cloud Run | Kubernetes | Linux | n8n | Docker | Docker Compose | GitHub Actions | CI/CD | Jira | Microsoft Teams | Insomnia | Postman | QA (Garantia da Qualidade) | Canva | Versionamento | Metodologias Ágeis | Back4App | Microsoft Office | Suporte Técnico | Automação | Desenvolvimento Back-end | Visão Crítica | Fluxogramas | Identificação de Padrões",
     },
     en: {
       "cv.title": "Rhyan Lemos Silveira — Resume",
@@ -96,16 +96,16 @@
       "cv.competencies.title": "Competencies",
       "cv.competencies.fullstack": "Full Stack",
       "cv.competencies.fullstackValue":
-        "React, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Bootstrap, Figma",
+        "React, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Bootstrap, Vite, Figma, Canva",
       "cv.competencies.backend": "Back-end",
       "cv.competencies.backendValue":
-        "Python, Node.js, PHP, REST APIs, MongoDB, MySQL, SQL",
+        "Python, Node.js, PHP, Go, Rust, FastAPI, Django, REST APIs, MongoDB, MySQL, PostgreSQL, SQLite, Elasticsearch, SQL",
       "cv.competencies.devops": "DevOps & Cloud",
       "cv.competencies.devopsValue":
-        "Docker, Docker Compose, GitHub Actions, CI/CD, Azure, Google Cloud",
+        "Docker, Docker Compose, Kubernetes, Cloud Run, Linux, n8n, GitHub Actions, CI/CD, AWS, Azure, Google Cloud",
       "cv.competencies.quality": "Quality",
       "cv.competencies.qualityValue":
-        "Git/GitHub, code review, QA, Scrum, Kanban, technical documentation",
+        "Git/GitHub, code review, QA (Quality Assurance), Scrum, Kanban, Jira, Microsoft Teams, Insomnia, Postman, technical documentation",
       "cv.experience.title": "Professional Experience",
       "cv.revio.title":
         "REVIO Tecnologia <span>· Full Stack Developer</span>",
@@ -167,7 +167,7 @@
         "Portuguese — native · English — advanced · Spanish — basic",
       "cv.skills.title": "Skills",
       "cv.skills.text":
-        "HTML | CSS | JavaScript | TypeScript | React | Node.js | Python | PHP | MySQL | SQL | Azure | Google Cloud Console | CI/CD | Version Control | Agile Methodologies | Back4App | Microsoft Office | Technical Support | Automation | Back-end Development | Critical Thinking | Flowcharts | Pattern Recognition",
+        "HTML | CSS | JavaScript | TypeScript | React | Node.js | Python | PHP | Go | Rust | FastAPI | Django | Vite | MySQL | PostgreSQL | SQLite | SQL | Elasticsearch | AWS | Azure | Google Cloud | Cloud Run | Kubernetes | Linux | n8n | Docker | Docker Compose | GitHub Actions | CI/CD | Jira | Microsoft Teams | Insomnia | Postman | QA (Quality Assurance) | Canva | Version Control | Agile Methodologies | Back4App | Microsoft Office | Technical Support | Automation | Back-end Development | Critical Thinking | Flowcharts | Pattern Recognition",
     },
   };
 

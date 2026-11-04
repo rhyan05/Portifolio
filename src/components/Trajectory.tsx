@@ -137,7 +137,10 @@ export function Trajectory() {
         </div>
 
         <div className="mt-12 text-center" data-reveal>
-          <a href="#apresentacao" className="btn btn-secondary">
+          <a
+            href="#apresentacao"
+            className="btn btn-primary bg-gradient-to-r from-mint via-mint-strong to-mint text-[1.05rem] font-bold shadow-[0_0_36px_-6px_rgba(46,242,182,0.95)] ring-2 ring-mint-strong/60 hover:scale-[1.03]"
+          >
             {t.trajectory.viewSlides}
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
               <line x1="5" y1="12" x2="19" y2="12" />

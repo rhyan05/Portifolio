@@ -4,13 +4,13 @@ import type { Project } from "../types";
 const pt: Project[] = [
   {
     title: "Argus - Scanner de Malware",
-    category: "frontend",
+    category: "backend",
     image: "/img-home/project/front-end/argus.jpg",
     description:
-      "Frontend interativo do Argus, scanner de malware local. Apresenta o pipeline de análise em tempo real, com simulação das etapas de recebimento, verificação e diagnóstico, além de vídeo demonstrativo do funcionamento.",
-    tech: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
+      "Scanner antivírus/malware local, CLI-first e multiplataforma. Usa ClamAV, YARA, heurísticas de PE/macros/arquivos compactados e VirusTotal (por SHA-256), com quarentena, relatórios JSON/CSV/HTML e UI web local.",
+    tech: ["Python", "ClamAV", "YARA", "VirusTotal"],
     demo: "https://www.youtube.com/watch?v=KzQmiNRJf60",
-    github: "https://github.com/rhyan05/argus-front",
+    github: "https://github.com/rhyan05/Argus",
   },
   {
     title: "Apple Shop Clone",
@@ -94,13 +94,13 @@ const pt: Project[] = [
 const en: Project[] = [
   {
     title: "Argus - Malware Scanner",
-    category: "frontend",
+    category: "backend",
     image: "/img-home/project/front-end/argus.jpg",
     description:
-      "Interactive frontend for Argus, a local malware scanner. It presents the analysis pipeline in real time, simulating intake, verification and diagnosis stages, plus a video walkthrough of the tool in action.",
-    tech: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
+      "Local antivirus/malware scanner, CLI-first and cross-platform. Uses ClamAV, YARA, PE/macro/archive heuristics and VirusTotal (by SHA-256), with quarantine, JSON/CSV/HTML reports and a local web UI.",
+    tech: ["Python", "ClamAV", "YARA", "VirusTotal"],
     demo: "https://www.youtube.com/watch?v=KzQmiNRJf60",
-    github: "https://github.com/rhyan05/argus-front",
+    github: "https://github.com/rhyan05/Argus",
   },
   {
     title: "Apple Shop Clone",
