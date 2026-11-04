@@ -21,6 +21,7 @@ const pt: Certification[] = [
   {
     title: "CC50: Introdução à Ciência da Computação",
     issuer: "Fundação Estudar · Harvard",
+    year: "2023",
     image: "/img-home/certifications/estudar-harvard-cc50.jpg",
     category: "development",
   },
@@ -194,6 +195,7 @@ const en: Certification[] = [
   {
     title: "CC50: Introduction to Computer Science",
     issuer: "Fundação Estudar · Harvard",
+    year: "2023",
     image: "/img-home/certifications/estudar-harvard-cc50.jpg",
     category: "development",
   },

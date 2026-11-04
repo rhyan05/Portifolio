@@ -33,7 +33,7 @@
       }
 
       .hero {
-        padding: 7.5mm 15mm 5mm;
+        padding: 5.5mm 11mm 4mm;
         background: #0b1220;
         color: #ffffff;
         border-bottom: 2mm solid #2ef2b6;
@@ -71,11 +71,11 @@
       }
 
       .content {
-        padding: 4mm 15mm 6mm;
+        padding: 3mm 11mm 4.5mm;
       }
 
       section {
-        margin-top: 2.5mm;
+        margin-top: 1.6mm;
       }
 
       section:first-child {
@@ -83,7 +83,7 @@
       }
 
       h2 {
-        margin: 0 0 1.4mm;
+        margin: 0 0 1mm;
         padding-bottom: 0.8mm;
         border-bottom: 0.3mm solid #dbe7e5;
         color: #0f766e;
@@ -97,8 +97,8 @@
       }
 
       .summary {
-        font-size: 9pt;
-        line-height: 1.35;
+        font-size: 8.7pt;
+        line-height: 1.28;
         color: #334155;
       }
 
@@ -110,10 +110,10 @@
 
       .skill-row {
         display: grid;
-        grid-template-columns: 31mm 1fr;
-        gap: 3mm;
-        font-size: 8.55pt;
-        line-height: 1.27;
+        grid-template-columns: 39mm 1fr;
+        gap: 2.5mm;
+        font-size: 8.35pt;
+        line-height: 1.2;
       }
 
       .skill-row dt {
@@ -127,7 +127,7 @@
       }
 
       .job {
-        margin-bottom: 1.7mm;
+        margin-bottom: 1.1mm;
       }
 
       .job:last-child {
@@ -168,10 +168,10 @@
       }
 
       .job li {
-        margin-bottom: 0.55mm;
+        margin-bottom: 0.3mm;
         color: #334155;
-        font-size: 8.65pt;
-        line-height: 1.28;
+        font-size: 8.4pt;
+        line-height: 1.22;
       }
 
       .job li::marker {
@@ -181,8 +181,8 @@
       .job p {
         margin-top: 0.8mm;
         color: #475569;
-        font-size: 8.4pt;
-        line-height: 1.25;
+        font-size: 8.25pt;
+        line-height: 1.2;
       }
 
       .job.compact {
@@ -191,7 +191,7 @@
 
       .projects {
         display: grid;
-        gap: 1.2mm;
+        gap: 0.9mm;
       }
 
       .project-head {
@@ -216,8 +216,8 @@
       .project p {
         margin-top: 0.5mm;
         color: #475569;
-        font-size: 8.45pt;
-        line-height: 1.25;
+        font-size: 8.3pt;
+        line-height: 1.2;
       }
 
       .line-row {
@@ -225,7 +225,7 @@
         align-items: baseline;
         justify-content: space-between;
         gap: 4mm;
-        margin-bottom: 1.4mm;
+        margin-bottom: 1mm;
       }
 
       .line-row:last-child {
@@ -244,7 +244,7 @@
 
       .cert-list {
         display: grid;
-        gap: 0.5mm;
+        gap: 0.3mm;
         margin: 0;
         padding: 0;
         list-style: none;
@@ -255,8 +255,8 @@
         align-items: baseline;
         justify-content: space-between;
         gap: 4mm;
-        font-size: 8.45pt;
-        line-height: 1.24;
+        font-size: 8.3pt;
+        line-height: 1.18;
       }
 
       .cert-list span {
@@ -268,7 +268,7 @@
 
       .languages {
         color: #334155;
-        font-size: 8.7pt;
+        font-size: 8.5pt;
       }
     </style>
   </head>
@@ -297,23 +297,35 @@
         </section>
 
         <section>
-          <h2 data-i18n="cv.competencies.title">Competências</h2>
+          <h2 data-i18n="cv.competencies.title">Competências Técnicas</h2>
           <dl class="skills">
             <div class="skill-row">
-              <dt data-i18n="cv.competencies.fullstack">Full Stack</dt>
-              <dd data-i18n="cv.competencies.fullstackValue">React, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Bootstrap, Vite, Figma, Canva</dd>
+              <dt data-i18n="cv.competencies.languages">Linguagens</dt>
+              <dd data-i18n="cv.competencies.languagesValue">Python, TypeScript, JavaScript, PHP, Go, Rust, SQL.</dd>
             </div>
             <div class="skill-row">
-              <dt data-i18n="cv.competencies.backend">Back-end</dt>
-              <dd data-i18n="cv.competencies.backendValue">Python, Node.js, PHP, Go, Rust, FastAPI, Django, APIs REST, MongoDB, MySQL, PostgreSQL, SQLite, Elasticsearch, SQL</dd>
+              <dt data-i18n="cv.competencies.frontend">Front-end</dt>
+              <dd data-i18n="cv.competencies.frontendValue">React, Next.js, Angular, HTML5, CSS3, Tailwind CSS, Bootstrap, Vite.</dd>
+            </div>
+            <div class="skill-row">
+              <dt data-i18n="cv.competencies.backend">Back-end &amp; APIs</dt>
+              <dd data-i18n="cv.competencies.backendValue">Node.js, FastAPI, Django, APIs REST.</dd>
+            </div>
+            <div class="skill-row">
+              <dt data-i18n="cv.competencies.data">Bancos de Dados &amp; Busca</dt>
+              <dd data-i18n="cv.competencies.dataValue">MongoDB, MySQL, PostgreSQL, SQLite, Elasticsearch, Back4App.</dd>
             </div>
             <div class="skill-row">
               <dt data-i18n="cv.competencies.devops">DevOps &amp; Cloud</dt>
-              <dd data-i18n="cv.competencies.devopsValue">Docker, Docker Compose, Kubernetes, Cloud Run, Linux, n8n, GitHub Actions, CI/CD, AWS, Azure, Google Cloud</dd>
+              <dd data-i18n="cv.competencies.devopsValue">Docker, Docker Compose, Kubernetes, GitHub Actions, CI/CD, AWS, Azure, Google Cloud, Cloud Run, Linux.</dd>
             </div>
             <div class="skill-row">
-              <dt data-i18n="cv.competencies.quality">Qualidade</dt>
-              <dd data-i18n="cv.competencies.qualityValue">Git/GitHub, code review, QA (Garantia da Qualidade), Scrum, Kanban, Jira, Microsoft Teams, Insomnia, Postman, documentação técnica</dd>
+              <dt data-i18n="cv.competencies.quality">Qualidade &amp; Gestão</dt>
+              <dd data-i18n="cv.competencies.qualityValue">Git, GitHub, Code Review, QA, Scrum, Kanban, Jira, documentação técnica.</dd>
+            </div>
+            <div class="skill-row">
+              <dt data-i18n="cv.competencies.tools">Ferramentas &amp; Automação</dt>
+              <dd data-i18n="cv.competencies.toolsValue">Postman, Insomnia, n8n, Figma, Canva, Microsoft Teams, Power BI, Microsoft Office.</dd>
             </div>
           </dl>
         </section>
@@ -328,19 +340,21 @@
             </div>
             <ul>
               <li data-i18n="cv.revio.item1">
-                Desenvolvimento e manutenção de aplicações web full stack com React, TypeScript,
-                Python, JavaScript, HTML, CSS e Tailwind.
+                Desenvolvimento e manutenção de aplicações web Full Stack utilizando React,
+                TypeScript e Python, participando da implementação de funcionalidades, integração
+                entre front-end e back-end e evolução da arquitetura das aplicações.
               </li>
               <li data-i18n="cv.revio.item2">
-                Criação de APIs REST e integrações de pagamento com Web Checkout e Webhooks.
+                Criação e manutenção de APIs REST com integrações de pagamento via Web Checkout e
+                Webhooks, garantindo fluxos transacionais confiáveis.
               </li>
               <li data-i18n="cv.revio.item3">
                 Gestão de ambientes e entregas com Docker, Docker Compose, GitHub Actions, CI/CD e
-                Google Cloud Console.
+                Google Cloud Console, apoiando deploys mais previsíveis.
               </li>
               <li data-i18n="cv.revio.item4">
-                Code review, QA e colaboração com design em protótipos no Figma, documentação técnica
-                e padronização de soluções.
+                Code review, QA e colaboração com design em protótipos no Figma, com documentação
+                técnica e padronização de soluções.
               </li>
             </ul>
           </article>
@@ -352,22 +366,14 @@
             </div>
             <ul>
               <li data-i18n="cv.hub.item1">
-                Desenvolvimento full stack com PHP, JavaScript, HTML e CSS, integrando um banco
-                MongoDB ao front-end.
+                Desenvolvimento Full Stack com PHP, JavaScript, HTML e CSS, integrando um banco
+                MongoDB ao front-end e participando da construção de uma aplicação funcional.
               </li>
               <li data-i18n="cv.hub.item2">
                 Apoio à gestão de equipe e projetos, organização de demandas e acompanhamento de
-                entregas.
+                entregas, contribuindo para o alinhamento e o cumprimento de prazos.
               </li>
             </ul>
-          </article>
-
-          <article class="job compact">
-            <div class="job-head">
-              <h3 data-i18n-html="cv.strongtech.title">StrongTech <span>· Técnico de Informática Júnior</span></h3>
-              <span class="date">10/2024 – 12/2024</span>
-            </div>
-            <p data-i18n="cv.strongtech.text">Montagem, manutenção e testes de hardware corporativo.</p>
           </article>
 
           <article class="job">
@@ -378,7 +384,11 @@
             <ul>
               <li data-i18n="cv.eniac.item1">
                 Manutenção e criação de páginas nos sites institucionais com HTML, CSS, Bootstrap e
-                PHP; pesquisas de qualidade e apoio à gestão ágil de projetos.
+                PHP, contribuindo para a atualização e a consistência do conteúdo.
+              </li>
+              <li data-i18n="cv.eniac.item2">
+                Pesquisas de qualidade e apoio à gestão ágil de projetos, colaborando com a
+                organização das entregas.
               </li>
             </ul>
           </article>
@@ -388,7 +398,7 @@
               <h3 data-i18n-html="cv.somar.title">SOMAR Contabilidade <span>· Estagiário de Suporte de Informática</span></h3>
               <span class="date">08/2021 – 07/2022</span>
             </div>
-            <p data-i18n="cv.somar.text">Suporte técnico, manutenção de computadores e relatórios de desempenho.</p>
+            <p data-i18n="cv.somar.text">Suporte técnico e manutenção de computadores, com elaboração de relatórios de desempenho e apoio à rotina de TI.</p>
           </article>
         </section>
 
@@ -397,24 +407,31 @@
           <div class="projects">
             <article class="project">
               <div class="project-head">
+                <h3 data-i18n-html="cv.project.argus.title">Argus — Scanner de Malware <span>Python · ClamAV · YARA · VirusTotal</span></h3>
+                <a href="https://github.com/rhyan05/Argus">GitHub ↗</a>
+              </div>
+              <p data-i18n="cv.project.argus.text">Scanner de malware local, CLI-first e multiplataforma, com detecção via ClamAV, YARA e heurísticas de PE, macros e arquivos compactados; inclui quarentena, relatórios JSON/CSV/HTML e UI web local.</p>
+            </article>
+            <article class="project">
+              <div class="project-head">
                 <h3 data-i18n-html="cv.project.toni.title">Toni — Assistente Financeiro <span>Python · Machine Learning · IA</span></h3>
                 <a href="https://stone-challenge-eight.vercel.app/">Demo ↗</a>
               </div>
-              <p data-i18n="cv.project.toni.text">Assistente financeiro com IA para microempreendedores, criado no desafio da Stone.</p>
+              <p data-i18n="cv.project.toni.text">Assistente financeiro com IA generativa para microempreendedores, desenvolvido no desafio da Stone para transformar dados financeiros em recomendações práticas e acessíveis.</p>
             </article>
             <article class="project">
               <div class="project-head">
                 <h3 data-i18n-html="cv.project.api.title">API Livraria <span>PHP · MySQL · REST API</span></h3>
                 <a href="https://github.com/rhyan05/livraria-API">GitHub ↗</a>
               </div>
-              <p data-i18n="cv.project.api.text">API RESTful com CRUD e banco relacional de cinco tabelas.</p>
+              <p data-i18n="cv.project.api.text">API RESTful com operações CRUD completas e modelagem relacional de cinco tabelas, aplicando boas práticas de organização de rotas, validação e persistência.</p>
             </article>
             <article class="project">
               <div class="project-head">
                 <h3 data-i18n-html="cv.project.alluh.title">Alluh <span>PHP · JavaScript · HTML · CSS</span></h3>
                 <a href="https://github.com/rhyan05/Projeto_Alluh">GitHub ↗</a>
               </div>
-              <p data-i18n="cv.project.alluh.text">Gestão de usuários com autenticação, upload de imagens e níveis de acesso.</p>
+              <p data-i18n="cv.project.alluh.text">Sistema de gestão de usuários com autenticação, upload de imagens e níveis de acesso, cobrindo desde o cadastro até o controle de permissões.</p>
             </article>
           </div>
         </section>
@@ -438,15 +455,15 @@
         </section>
 
         <section>
-          <h2 data-i18n="cv.certifications.title">Certificações</h2>
+          <h2 data-i18n="cv.certifications.title">Certificações e Cursos</h2>
           <ul class="cert-list">
             <li>
               <span data-i18n="cv.cert.azurePipelines">Azure Pipelines — CI/CD, Docker e Kubernetes no Azure DevOps</span>
               <span>Udemy · 2026</span>
             </li>
             <li><span data-i18n="cv.cert.az204">Introdução a AZ-204</span> <span>Microsoft · DIO · 2025</span></li>
-            <li><span data-i18n="cv.cert.lean">Lean Seis Sigma Green Belt</span> <span>FM2S</span></li>
-            <li><span data-i18n="cv.cert.cc50">CC50: Introdução à Ciência da Computação</span> <span>Fundação Estudar · Harvard</span></li>
+            <li><span data-i18n="cv.cert.lean">Lean Seis Sigma Green Belt</span> <span>FM2S · 2026</span></li>
+            <li><span data-i18n="cv.cert.cc50">CC50: Introdução à Ciência da Computação</span> <span>Fundação Estudar · Harvard · 2023</span></li>
             <li><span data-i18n="cv.cert.cptia">Capacitação em Inteligência Artificial (CPTIA)</span> <span>ENIAC</span></li>
             <li><span data-i18n="cv.cert.cybersecurity">Cybersecurity</span> <span>FIAP · 2025</span></li>
           </ul>
@@ -456,18 +473,6 @@
           <h2 data-i18n="cv.languages.title">Idiomas</h2>
           <p class="languages" data-i18n="cv.languages.text">
             Português — nativo · Inglês — avançado · Espanhol — básico
-          </p>
-        </section>
-
-        <section>
-          <h2 data-i18n="cv.skills.title">Habilidades</h2>
-          <p class="languages" data-i18n="cv.skills.text">
-            HTML | CSS | JavaScript | TypeScript | React | Node.js | Python | PHP | Go | Rust | FastAPI |
-            Django | Vite | MySQL | PostgreSQL | SQLite | SQL | Elasticsearch | AWS | Azure |
-            Google Cloud | Cloud Run | Kubernetes | Linux | n8n | Docker | Docker Compose |
-            GitHub Actions | CI/CD | Jira | Microsoft Teams | Insomnia | Postman | QA (Garantia da Qualidade) | Canva | Versionamento |
-            Metodologias Ágeis | Back4App | Microsoft Office | Suporte Técnico | Automação |
-            Desenvolvimento Back-end | Visão Crítica | Fluxogramas | Identificação de Padrões
           </p>
         </section>
       </div>
