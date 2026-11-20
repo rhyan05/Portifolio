@@ -1,4 +1,4 @@
-export type ProjectCategory = "frontend" | "backend" | "machine-learning";
+export type ProjectCategory = "frontend" | "backend" | "machine-learning" | "tools";
 
 export interface Project {
   title: string;

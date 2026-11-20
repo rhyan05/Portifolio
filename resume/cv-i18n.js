@@ -62,19 +62,27 @@
       "cv.project.argus.title":
         "Argus — Scanner de Malware <span>Python · ClamAV · YARA · VirusTotal</span>",
       "cv.project.argus.text":
-        "Scanner de malware local, CLI-first e multiplataforma, com detecção via ClamAV, YARA e heurísticas de PE, macros e arquivos compactados; inclui quarentena, relatórios JSON/CSV/HTML e UI web local.",
+        "Scanner de malware local CLI-first com ClamAV, YARA, heurísticas e VirusTotal, quarentena e relatórios.",
       "cv.project.toni.title":
         "Toni — Assistente Financeiro <span>Python · Machine Learning · IA</span>",
       "cv.project.toni.text":
-        "Assistente financeiro com IA generativa para microempreendedores, desenvolvido no desafio da Stone para transformar dados financeiros em recomendações práticas e acessíveis.",
+        "Assistente financeiro com IA generativa para microempreendedores, criado no desafio da Stone.",
       "cv.project.api.title":
         "API Livraria <span>PHP · MySQL · REST API</span>",
       "cv.project.api.text":
-        "API RESTful com operações CRUD completas e modelagem relacional de cinco tabelas, aplicando boas práticas de organização de rotas, validação e persistência.",
+        "API RESTful com CRUD completo e modelagem relacional de cinco tabelas, com boas práticas.",
       "cv.project.alluh.title":
         "Alluh <span>PHP · JavaScript · HTML · CSS</span>",
       "cv.project.alluh.text":
-        "Sistema de gestão de usuários com autenticação, upload de imagens e níveis de acesso, cobrindo desde o cadastro até o controle de permissões.",
+        "Gestão de usuários com autenticação, upload de imagens e níveis de acesso.",
+      "cv.project.gitcontrol.title":
+        "GitControl — Gerenciador Git <span>Go · Tauri · React</span>",
+      "cv.project.gitcontrol.text":
+        "Gerenciador Git com TUI, CLI JSON e app desktop, publicado no PyPI.",
+      "cv.project.reponexia.title":
+        "RepoNexia — Onboarding de Repositórios <span>Python · Rust · LLM</span>",
+      "cv.project.reponexia.text":
+        "CLI que mapeia arquitetura e dependências de um repositório e gera onboarding com LLM.",
       "cv.education.title": "Formação",
       "cv.education.degree": "Bacharelado em Sistemas de Informação",
       "cv.education.degreeDate": "08/2024 – 06/2027 · cursando",
@@ -155,19 +163,27 @@
       "cv.project.argus.title":
         "Argus — Malware Scanner <span>Python · ClamAV · YARA · VirusTotal</span>",
       "cv.project.argus.text":
-        "Local, CLI-first, cross-platform malware scanner with detection via ClamAV, YARA and PE/macro/archive heuristics; includes quarantine, JSON/CSV/HTML reports and a local web UI.",
+        "CLI-first local malware scanner with ClamAV, YARA, heuristics and VirusTotal, quarantine and reports.",
       "cv.project.toni.title":
         "Toni — Financial Assistant <span>Python · Machine Learning · AI</span>",
       "cv.project.toni.text":
-        "Generative-AI financial assistant for micro-entrepreneurs, built for the Stone challenge to turn financial data into practical, accessible recommendations.",
+        "Generative-AI financial assistant for micro-entrepreneurs, built for the Stone challenge.",
       "cv.project.api.title":
         "Bookstore API <span>PHP · MySQL · REST API</span>",
       "cv.project.api.text":
-        "RESTful API with full CRUD operations and a five-table relational model, applying best practices for route organization, validation and persistence.",
+        "RESTful API with full CRUD and a five-table relational model, following best practices.",
       "cv.project.alluh.title":
         "Alluh <span>PHP · JavaScript · HTML · CSS</span>",
       "cv.project.alluh.text":
-        "User management system with authentication, image uploads and role-based access levels, covering everything from sign-up to permission control.",
+        "User management with authentication, image uploads and access levels.",
+      "cv.project.gitcontrol.title":
+        "GitControl — Git Manager <span>Go · Tauri · React</span>",
+      "cv.project.gitcontrol.text":
+        "Git manager with TUI, JSON CLI and desktop app, published on PyPI.",
+      "cv.project.reponexia.title":
+        "RepoNexia — Repository Onboarding <span>Python · Rust · LLM</span>",
+      "cv.project.reponexia.text":
+        "CLI that maps a repository's architecture and dependencies and generates an onboarding doc with an LLM.",
       "cv.education.title": "Education",
       "cv.education.degree": "Bachelor's Degree in Information Systems",
       "cv.education.degreeDate": "08/2024 – 06/2027 · in progress",

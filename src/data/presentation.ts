@@ -98,10 +98,15 @@ const projectAccents: Record<ProjectCategory, Accent> = {
   frontend: "mint",
   backend: "violet",
   "machine-learning": "magenta",
+  tools: "mint",
 };
 
 const projectSummaries: Record<Lang, Record<string, string>> = {
   pt: {
+    "GitControl — Gerenciador Git":
+      "Gerenciador Git com TUI em Go, CLI JSON e desktop em Tauri + React.",
+    "RepoNexia — Onboarding de Repositórios":
+      "CLI em Python/Rust que mapeia um repositório e gera onboarding doc com LLM.",
     "Argus - Scanner de Malware":
       "Frontend do scanner local Argus, com pipeline de análise simulado e vídeo demonstrativo.",
     "Apple Shop Clone":
@@ -122,6 +127,10 @@ const projectSummaries: Record<Lang, Record<string, string>> = {
       "Estudos de ML com Scikit-learn e Pandas, incluindo classificação de dados médicos.",
   },
   en: {
+    "GitControl — Git Manager":
+      "Git manager with a Go TUI, JSON CLI and a Tauri + React desktop app.",
+    "RepoNexia — Repository Onboarding":
+      "Python/Rust CLI that maps a repository and generates an onboarding doc with an LLM.",
     "Argus - Malware Scanner":
       "Frontend for the Argus local scanner, with a simulated analysis pipeline and video walkthrough.",
     "Apple Shop Clone":
@@ -148,16 +157,18 @@ const projectCategoryLabels: Record<Lang, Record<ProjectCategory, string>> = {
     frontend: "Front-end",
     backend: "Back-end",
     "machine-learning": "Machine Learning",
+    tools: "Ferramentas",
   },
   en: {
     frontend: "Front-end",
     backend: "Back-end",
     "machine-learning": "Machine Learning",
+    tools: "Tools",
   },
 };
 
 function buildProjectGroups(lang: Lang): PresentationContent["projectGroups"] {
-  return (["frontend", "backend", "machine-learning"] as const).map((category) => ({
+  return (["frontend", "backend", "machine-learning", "tools"] as const).map((category) => ({
     category,
     label: projectCategoryLabels[lang][category],
     accent: projectAccents[category],

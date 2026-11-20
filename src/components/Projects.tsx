@@ -18,6 +18,7 @@ export function Projects() {
     { value: "frontend", label: t.projects.filters.frontend },
     { value: "backend", label: t.projects.filters.backend },
     { value: "machine-learning", label: t.projects.filters["machine-learning"] },
+    { value: "tools", label: t.projects.filters.tools },
   ];
 
   const filtered = useMemo(() => {

@@ -807,10 +807,12 @@ function addProjects() {
     `${content.projectCount} ${deck.projects.subtitle}`,
   );
 
+  const gap = 24;
+  const columnWidth = (1152 - gap * (content.projectGroups.length - 1)) / content.projectGroups.length;
   content.projectGroups.forEach((group, groupIndex) => {
-    const x = 64 + groupIndex * 392;
+    const x = 64 + groupIndex * (columnWidth + gap);
     const y = 190;
-    const width = 368;
+    const width = columnWidth;
     const height = 430;
     const color = accent[group.accent];
 

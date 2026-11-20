@@ -3,8 +3,27 @@ import type { Project } from "../types";
 
 const pt: Project[] = [
   {
+    title: "GitControl — Gerenciador Git",
+    category: "tools",
+    image: "/img-home/project/tools/gitcontrol.png",
+    description:
+      "Gerenciador Git com três interfaces sobre o mesmo core: TUI em Go, CLI JSON para automação e app desktop em Tauri + React. Publicado no PyPI, com builds para Windows, Linux e macOS.",
+    tech: ["Go", "Tauri", "React", "TypeScript", "Bubble Tea"],
+    demo: "https://youtu.be/BicotUEnj6E",
+    github: "https://github.com/rhyan05/gitcontrol",
+  },
+  {
+    title: "RepoNexia — Onboarding de Repositórios",
+    category: "tools",
+    image: "/img-home/project/tools/reponexia.svg",
+    description:
+      "CLI que explica um repositório desconhecido: mapeia arquitetura, entry points e dependências críticas, e gera um onboarding doc com LLM. Motor em Rust com orquestrador em Python e redaction de segredos antes do LLM.",
+    tech: ["Python", "Rust", "LLM", "CLI"],
+    github: "https://github.com/rhyan05/reponexia",
+  },
+  {
     title: "Argus - Scanner de Malware",
-    category: "backend",
+    category: "tools",
     image: "/img-home/project/front-end/argus.jpg",
     description:
       "Scanner antivírus/malware local, CLI-first e multiplataforma. Usa ClamAV, YARA, heurísticas de PE/macros/arquivos compactados e VirusTotal (por SHA-256), com quarentena, relatórios JSON/CSV/HTML e UI web local.",
@@ -93,8 +112,27 @@ const pt: Project[] = [
 
 const en: Project[] = [
   {
+    title: "GitControl — Git Manager",
+    category: "tools",
+    image: "/img-home/project/tools/gitcontrol.png",
+    description:
+      "Git manager with three interfaces over the same core: a Go TUI, a JSON CLI for automation and a Tauri + React desktop app. Published on PyPI, with builds for Windows, Linux and macOS.",
+    tech: ["Go", "Tauri", "React", "TypeScript", "Bubble Tea"],
+    demo: "https://youtu.be/BicotUEnj6E",
+    github: "https://github.com/rhyan05/gitcontrol",
+  },
+  {
+    title: "RepoNexia — Repository Onboarding",
+    category: "tools",
+    image: "/img-home/project/tools/reponexia.svg",
+    description:
+      "CLI that explains an unfamiliar repository: maps architecture, entry points and critical dependencies, and generates an onboarding doc with an LLM. Rust engine with a Python orchestrator and secret redaction before the LLM.",
+    tech: ["Python", "Rust", "LLM", "CLI"],
+    github: "https://github.com/rhyan05/reponexia",
+  },
+  {
     title: "Argus - Malware Scanner",
-    category: "backend",
+    category: "tools",
     image: "/img-home/project/front-end/argus.jpg",
     description:
       "Local antivirus/malware scanner, CLI-first and cross-platform. Uses ClamAV, YARA, PE/macro/archive heuristics and VirusTotal (by SHA-256), with quarantine, JSON/CSV/HTML reports and a local web UI.",

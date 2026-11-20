@@ -600,7 +600,7 @@ function ProjectsSlide() {
       title={deck.projects.title}
       subtitle={`${projectCount} ${deck.projects.subtitle}`}
     >
-      <div className="grid flex-1 grid-cols-3 gap-3">
+      <div className="grid flex-1 grid-cols-4 gap-3">
         {projectGroups.map((group) => (
           <div
             key={group.category}
