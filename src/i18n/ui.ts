@@ -31,9 +31,9 @@ const pt = {
   hero: {
     available: "Disponível para novos desafios",
     greeting: "Olá, eu sou",
-    role: "Desenvolvedor Full Stack apaixonado por criar soluções inovadoras e experiências digitais excepcionais.",
+    role: "Desenvolvedor Full Stack com foco em back-end. Construo aplicações web, APIs e integrações de pagamento.",
     description:
-      "Especializado em desenvolvimento web moderno, gestão de projetos e metodologias ágeis. Busco constantemente novos desafios para expandir meus conhecimentos e contribuir para projetos impactantes.",
+      "Trabalho com Python, FastAPI, React e TypeScript, Docker, CI/CD e bancos PostgreSQL, MongoDB e Elasticsearch. Também tenho experiência com gestão de projetos e metodologias ágeis (Scrum e Kanban).",
     viewResume: "Ver Currículo",
     linkedin: "LinkedIn",
     viewPresentation: "Ver apresentação",
@@ -50,21 +50,25 @@ const pt = {
     eyebrow: "Sobre mim",
     title: "Como eu trabalho",
     subtitle: "Conheça um pouco mais sobre minha jornada e expertise",
+    lead: [
+      "Sou Desenvolvedor Full Stack com foco em back-end. Desenvolvo aplicações web, APIs REST e integrações de pagamento, com Python, FastAPI, React e TypeScript. Na REVIO, criei do zero uma API de métricas e telemetria que registra o comportamento dos usuários e processa mais de 15 mil requisições por dia, com picos de 45 usuários simultâneos: dados que orientam melhorias de produto e a captura de erros em tempo real.",
+      "Também atuo com Docker, Cloudflare (DNS, Tunnel, acesso às APIs e segurança), CI/CD e bancos PostgreSQL, MongoDB e Elasticsearch. Inglês avançado, metodologias ágeis (Scrum e Kanban) e uma base sólida em suporte técnico, que fortaleceu meu diagnóstico e resolução de problemas.",
+    ],
     cards: [
       {
         title: "Desenvolvimento Full Stack",
         description:
-          "Sou um desenvolvedor apaixonado por tecnologia, com experiência sólida em desenvolvimento web completo. Trabalho com as mais modernas tecnologias para criar aplicações robustas, escaláveis e com excelente experiência do usuário.",
+          "Desenvolvo aplicações web e APIs com Python, FastAPI, TypeScript e React, incluindo integrações de pagamento e observabilidade. Na REVIO, criei uma API de métricas que registra o comportamento dos usuários e apoia melhorias de produto.",
       },
       {
         title: "Design & UX/UI",
         description:
-          "Possuo expertise em design de interfaces e experiência do usuário, criando layouts intuitivos e visualmente atrativos. Desenvolvo posts profissionais e apresentações animadas que comunicam efetivamente a mensagem desejada.",
+          "Desenho interfaces e cuido da experiência do usuário, com layouts pensados para cada tela. Também produzo posts profissionais e apresentações animadas.",
       },
       {
         title: "Gestão & Metodologias Ágeis",
         description:
-          "Experiência prática em gestão de pessoas e projetos, aplicando metodologias ágeis no dia a dia. Busco constantemente novos conhecimentos e conexões para evoluir profissionalmente e contribuir para o sucesso das equipes.",
+          "Gestão de pessoas e projetos com metodologias ágeis (Scrum e Kanban). Estou sempre aprendendo e trocando ideia com a equipe para melhorar o trabalho.",
       },
     ],
   },
@@ -90,7 +94,7 @@ const pt = {
   certifications: {
     eyebrow: "Aprendizado contínuo",
     title: "Certificações",
-    selection: "Estes são os principais destaques. Veja a lista completa —",
+    selection: "Estes são os principais destaques. Veja a lista completa:",
     countLabel: "certificações",
     on: "no",
     linkedin: "LinkedIn ↗",
@@ -102,10 +106,16 @@ const pt = {
       ai: "IA",
       management: "Gestão & Soft Skills",
       language: "Idiomas",
+      devAi: "Dev & IA",
+      managementLanguage: "Gestão & Idiomas",
     },
     viewAllPrefix: "Ver todas as",
     viewAllSuffix: "no LinkedIn ↗",
     enlarge: "Ampliar certificado:",
+    institution: "Instituição",
+    empty: "Nenhum certificado encontrado para esse filtro.",
+    allInstitutions: "Todas as instituições",
+    viewCertificate: "Ver certificado",
   },
   projects: {
     eyebrow: "Portfólio",
@@ -157,7 +167,7 @@ const pt = {
     eyebrow: "Contato",
     title: "Vamos Trabalhar Juntos?",
     subtitle:
-      "Estou sempre aberto a novas oportunidades e desafios interessantes. Se você tem um projeto em mente ou gostaria de discutir possibilidades de colaboração, não hesite em entrar em contato.",
+      "Aberto a novas oportunidades. Se tem um projeto ou quer conversar sobre colaboração, entre em contato.",
     resume: "Currículo",
     location: "Guarulhos · SP · Brasil",
   },
@@ -206,9 +216,9 @@ const en: Ui = {
   hero: {
     available: "Available for new challenges",
     greeting: "Hi, I'm",
-    role: "Full Stack Developer passionate about creating innovative solutions and exceptional digital experiences.",
+    role: "Full Stack Developer focused on back-end. I build web applications, APIs and payment integrations.",
     description:
-      "Specialized in modern web development, project management and agile methodologies. I constantly seek new challenges to expand my knowledge and contribute to impactful projects.",
+      "I work with Python, FastAPI, React and TypeScript, Docker, CI/CD and PostgreSQL, MongoDB and Elasticsearch databases. I also have experience with project management and agile methodologies (Scrum and Kanban).",
     viewResume: "View Resume",
     linkedin: "LinkedIn",
     viewPresentation: "View presentation",
@@ -225,21 +235,25 @@ const en: Ui = {
     eyebrow: "About me",
     title: "How I work",
     subtitle: "Learn a little more about my journey and expertise",
+    lead: [
+      "I'm a Full Stack Developer focused on back-end. I build web applications, REST APIs and payment integrations with Python, FastAPI, React and TypeScript. At REVIO, I created a metrics and telemetry API from scratch that tracks user behavior and handles 15k+ requests per day, with peaks of 45 concurrent users: data that guides product improvements and real-time error capture.",
+      "I also work with Docker, Cloudflare (DNS, Tunnel, API access and security), CI/CD and PostgreSQL, MongoDB and Elasticsearch databases. Advanced English, agile methodologies (Scrum and Kanban) and a solid technical support background that strengthened my diagnosis and problem-solving skills.",
+    ],
     cards: [
       {
         title: "Full Stack Development",
         description:
-          "I'm a developer passionate about technology, with solid experience in complete web development. I work with the most modern technologies to create robust, scalable applications with an excellent user experience.",
+          "I build web applications and APIs with Python, FastAPI, TypeScript and React, including payment integrations and observability. At REVIO, I created a metrics API that tracks user behavior and supports product improvements.",
       },
       {
         title: "Design & UX/UI",
         description:
-          "I have expertise in interface design and user experience, creating intuitive and visually appealing layouts. I develop professional posts and animated presentations that effectively communicate the intended message.",
+          "I design interfaces and take care of the user experience, with layouts built for each screen. I also produce professional posts and animated presentations.",
       },
       {
         title: "Management & Agile Methodologies",
         description:
-          "Hands-on experience in people and project management, applying agile methodologies daily. I constantly seek new knowledge and connections to grow professionally and contribute to team success.",
+          "People and project management with agile methodologies (Scrum and Kanban). I'm always learning and swapping ideas with the team to improve the work.",
       },
     ],
   },
@@ -265,7 +279,7 @@ const en: Ui = {
   certifications: {
     eyebrow: "Continuous learning",
     title: "Certifications",
-    selection: "These are the main highlights. See the full list —",
+    selection: "These are the main highlights. See the full list:",
     countLabel: "certifications",
     on: "on",
     linkedin: "LinkedIn ↗",
@@ -277,10 +291,16 @@ const en: Ui = {
       ai: "AI",
       management: "Management & Soft Skills",
       language: "Languages",
+      devAi: "Dev & AI",
+      managementLanguage: "Management & Languages",
     },
     viewAllPrefix: "See all",
     viewAllSuffix: "on LinkedIn ↗",
     enlarge: "Enlarge certificate:",
+    institution: "Institution",
+    empty: "No certificates found for this filter.",
+    allInstitutions: "All institutions",
+    viewCertificate: "View certificate",
   },
   projects: {
     eyebrow: "Portfolio",
@@ -332,7 +352,7 @@ const en: Ui = {
     eyebrow: "Contact",
     title: "Let's Work Together?",
     subtitle:
-      "I'm always open to new opportunities and interesting challenges. If you have a project in mind or would like to discuss collaboration possibilities, don't hesitate to get in touch.",
+      "Open to new opportunities. If you have a project or want to talk about collaborating, get in touch.",
     resume: "Resume",
     location: "Guarulhos · SP · Brazil",
   },

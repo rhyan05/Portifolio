@@ -1,8 +1,11 @@
+import { useState } from "react";
 import { useLanguage } from "../i18n/LanguageProvider";
 import type { Project } from "../types";
+import { Spinner } from "./Spinner";
 
 export function ProjectCard({ project }: { project: Project }) {
   const { t } = useLanguage();
+  const [loaded, setLoaded] = useState(false);
 
   return (
     <article className="group glass flex flex-col overflow-hidden rounded-3xl transition-all duration-300 hover:-translate-y-1.5 hover:border-mint/30 hover:shadow-[0_24px_60px_-28px_rgba(46,242,182,0.5)]">
@@ -11,12 +14,20 @@ export function ProjectCard({ project }: { project: Project }) {
           src={project.image}
           alt={project.title}
           loading="lazy"
-          className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+          onLoad={() => setLoaded(true)}
+          className={`h-full w-full object-cover transition-all duration-700 group-hover:scale-105 ${
+            loaded ? "opacity-100" : "opacity-0"
+          }`}
         />
         <div
           aria-hidden="true"
           className="absolute inset-0 bg-gradient-to-t from-night via-night/10 to-transparent opacity-80"
         />
+        {!loaded && (
+          <span className="absolute inset-0 z-10 flex items-center justify-center">
+            <Spinner />
+          </span>
+        )}
         <span className="absolute left-4 top-4 rounded-full border border-white/15 bg-night/70 px-3 py-1 text-[0.7rem] font-medium text-mint backdrop-blur-md">
           {t.projects.filters[project.category]}
         </span>

@@ -25,6 +25,21 @@ export function About() {
           subtitle={t.about.subtitle}
         />
 
+        <div
+          data-reveal
+          className="glass relative mb-6 overflow-hidden rounded-[var(--radius-card)] p-7 md:p-9"
+        >
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute -right-16 -top-16 h-48 w-48 rounded-full bg-mint/10 blur-3xl"
+          />
+          <div className="relative flex flex-col gap-4 text-[0.98rem] leading-relaxed text-muted">
+            {t.about.lead.map((paragraph) => (
+              <p key={paragraph}>{paragraph}</p>
+            ))}
+          </div>
+        </div>
+
         <div className="grid gap-6 md:grid-cols-3">
           {cards.map((card, index) => (
             <article

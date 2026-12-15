@@ -1,7 +1,7 @@
 ﻿import fsModule from "node:fs";
 import path from "node:path";
 import PptxGenJS from "pptxgenjs";
-import { email, portfolioUrl, presentation } from "../src/data/presentation";
+import { email, portfolioUrl, portfolioUrlEn, presentation, profileTechs } from "../src/data/presentation";
 import { certificationTotal } from "../src/data/certifications";
 import { timeline } from "../src/data/timeline";
 import { deckText } from "../src/i18n/deck";
@@ -54,6 +54,15 @@ const UNIT = 13.333 / 1280;
 const u = (px: number) => px * UNIT;
 const fs = (px: number) => px * 0.75;
 const TOTAL_SLIDES = content.deckSlides.length;
+
+const coverTechs = [
+  { name: "Python", icon: "img-home/icon-skills/hard-skills/python.svg", x: 780, y: 208, w: 112 },
+  { name: "React", icon: "img-home/icon-skills/framework/React.png", x: 1100, y: 208, w: 108 },
+  { name: "PostgreSQL", icon: "img-home/icon-skills/database/postgresql.svg", x: 740, y: 300, w: 132 },
+  { name: "Cloudflare", icon: "img-home/icon-skills/devops/cloudflare.svg", x: 1152, y: 300, w: 118 },
+  { name: "TypeScript", icon: "img-home/icon-skills/hard-skills/typescript.svg", x: 778, y: 404, w: 122 },
+  { name: "FastAPI", icon: "img-home/icon-skills/framework/fastapi.svg", x: 1058, y: 404, w: 112 },
+];
 
 type Slide = ReturnType<typeof pptx.addSlide>;
 
@@ -331,21 +340,18 @@ function addCover() {
     align: "center",
   });
 
-  addShape(slide, pptx.ShapeType.roundRect, 1100, 208, 108, 30, {
-    rectRadius: 0.5,
-    fill: { color: C.night, transparency: 15 },
-    line: { color: C.white, transparency: 80, width: 0.75 },
+  coverTechs.forEach((tech) => {
+    addShape(slide, pptx.ShapeType.roundRect, tech.x, tech.y, tech.w, 30, {
+      rectRadius: 0.5,
+      fill: { color: C.night, transparency: 15 },
+      line: { color: C.white, transparency: 80, width: 0.75 },
+    });
+    addIcon(slide, tech.icon, tech.x + 12, tech.y + 7, 15);
+    addText(slide, tech.name, tech.x + 30, tech.y + 8, tech.w - 42, 16, {
+      fontSize: fs(10),
+      bold: true,
+    });
   });
-  addIcon(slide, "img-home/icon-skills/framework/React.png", 1112, 215, 15);
-  addText(slide, "React", 1130, 216, 66, 16, { fontSize: fs(10), bold: true });
-
-  addShape(slide, pptx.ShapeType.roundRect, 778, 404, 122, 30, {
-    rectRadius: 0.5,
-    fill: { color: C.night, transparency: 15 },
-    line: { color: C.white, transparency: 80, width: 0.75 },
-  });
-  addIcon(slide, "img-home/icon-skills/hard-skills/typescript.svg", 790, 411, 15);
-  addText(slide, "TypeScript", 808, 412, 82, 16, { fontSize: fs(10), bold: true });
 
   addShape(slide, pptx.ShapeType.roundRect, 64, 648, 34, 34, {
     rectRadius: 0.28,
@@ -392,7 +398,23 @@ function addProfile() {
     color: C.muted,
     lineSpacing: fs(18),
   });
-  addChips(slide, content.profile.stack, 64, 300, 330, C.mint);
+  profileTechs.forEach((tech, index) => {
+    const col = index % 2;
+    const row = Math.floor(index / 2);
+    const x = 64 + col * 168;
+    const y = 300 + row * 32;
+    addShape(slide, pptx.ShapeType.roundRect, x, y, 160, 26, {
+      rectRadius: 0.35,
+      fill: { color: C.white, transparency: 94 },
+      line: { color: C.white, transparency: 88, width: 0.5 },
+    });
+    addIcon(slide, tech.icon, x + 8, y + 7, 13);
+    addText(slide, tech.name, x + 26, y + 6, 128, 14, {
+      fontSize: fs(9.5),
+      bold: true,
+      color: C.fg,
+    });
+  });
 
   addCard(slide, 64, 500, 330, 120, C.mint);
   addText(slide, deck.profile.base.toUpperCase(), 84, 516, 120, 14, {
@@ -1083,6 +1105,7 @@ function addLinks() {
 
 function addClosing() {
   const slide = pptx.addSlide();
+  const siteUrl = lang === "en" ? portfolioUrlEn : portfolioUrl;
   addBackground(slide);
   addTopBar(slide, 12);
 
@@ -1126,13 +1149,14 @@ function addClosing() {
     C.mint,
   );
 
-  addText(slide, portfolioUrl, 200, 512, 880, 20, {
+  addText(slide, siteUrl, 200, 512, 880, 20, {
     fontSize: fs(8),
     color: C.muted,
     align: "center",
+    hyperlink: { url: siteUrl },
   });
 
-  slide.addNotes(deck.closing.notes + " " + portfolioUrl);
+  slide.addNotes(deck.closing.notes + " " + siteUrl);
 }
 
 async function main() {

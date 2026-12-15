@@ -63,7 +63,6 @@ export interface PresentationContent {
       highlights: string[];
     };
     workStyle: { title: string; description: string }[];
-    stack: string[];
   };
   certificateGroups: CertificateGroup[];
   certificateHighlightCount: number;
@@ -103,16 +102,16 @@ const projectAccents: Record<ProjectCategory, Accent> = {
 
 const projectSummaries: Record<Lang, Record<string, string>> = {
   pt: {
-    "GitControl — Gerenciador Git":
+    "GitControl: Gerenciador Git":
       "Gerenciador Git com TUI em Go, CLI JSON e desktop em Tauri + React.",
-    "RepoNexia — Onboarding de Repositórios":
+    "RepoNexia: Onboarding de Repositórios":
       "CLI em Python/Rust que mapeia um repositório e gera onboarding doc com LLM.",
     "Argus - Scanner de Malware":
       "Frontend do scanner local Argus, com pipeline de análise simulado e vídeo demonstrativo.",
     "Apple Shop Clone":
-      "Clone responsivo da Apple Shop, com fidelidade visual e experiência em diferentes dispositivos.",
+      "Clone da Apple Shop com foco em responsividade.",
     "Meteora E-commerce":
-      "E-commerce completo com catálogo, busca, promoções e navegação voltada à conversão.",
+      "E-commerce com catálogo, busca, promoções e navegação.",
     "Gerador de QR Code":
       "Ferramenta web para criar QR Codes personalizados a partir de URLs, sem instalação.",
     "Lista de Tarefas":
@@ -127,16 +126,16 @@ const projectSummaries: Record<Lang, Record<string, string>> = {
       "Estudos de ML com Scikit-learn e Pandas, incluindo classificação de dados médicos.",
   },
   en: {
-    "GitControl — Git Manager":
+    "GitControl: Git Manager":
       "Git manager with a Go TUI, JSON CLI and a Tauri + React desktop app.",
-    "RepoNexia — Repository Onboarding":
+    "RepoNexia: Repository Onboarding":
       "Python/Rust CLI that maps a repository and generates an onboarding doc with an LLM.",
     "Argus - Malware Scanner":
       "Frontend for the Argus local scanner, with a simulated analysis pipeline and video walkthrough.",
     "Apple Shop Clone":
-      "Responsive Apple Shop clone with visual fidelity and a great experience across devices.",
+      "Apple Shop clone focused on responsiveness.",
     "Meteora E-commerce":
-      "Complete e-commerce with catalog, search, promotions and conversion-focused navigation.",
+      "E-commerce with catalog, search, promotions and navigation.",
     "QR Code Generator":
       "Web tool for creating custom QR Codes from URLs, with no installation required.",
     "To-Do List":
@@ -190,8 +189,6 @@ const deckSlidesPt: DeckSlide[] = [
   { id: "talks", navTitle: "Palestras & eventos", variant: "talks" },
   { id: "projects", navTitle: "Projetos em destaque", variant: "projects" },
   { id: "metrics", navTitle: "Minhas métricas", variant: "metrics" },
-  { id: "matrix", navTitle: "Plano de carreira", variant: "matrix" },
-  { id: "roadmap", navTitle: "Trajetória em 3 etapas", variant: "roadmap" },
   { id: "links", navTitle: "Onde me encontrar", variant: "links" },
   { id: "closing", navTitle: "Meu site", variant: "closing" },
 ];
@@ -205,8 +202,6 @@ const deckSlidesEn: DeckSlide[] = [
   { id: "talks", navTitle: "Talks & events", variant: "talks" },
   { id: "projects", navTitle: "Featured projects", variant: "projects" },
   { id: "metrics", navTitle: "My metrics", variant: "metrics" },
-  { id: "matrix", navTitle: "Career plan", variant: "matrix" },
-  { id: "roadmap", navTitle: "3-step journey", variant: "roadmap" },
   { id: "links", navTitle: "Where to find me", variant: "links" },
   { id: "closing", navTitle: "My website", variant: "closing" },
 ];
@@ -217,7 +212,7 @@ const certificateGroupsPt: CertificateGroup[] = [
     accent: "violet",
     items: [
       {
-        title: "Azure Pipelines — CI/CD, Docker e Kubernetes",
+        title: "Azure Pipelines: CI/CD, Docker e Kubernetes",
         issuer: "Udemy",
         description: "CI/CD, containers e orquestração no Azure DevOps.",
       },
@@ -289,7 +284,7 @@ const certificateGroupsPt: CertificateGroup[] = [
         description: "Redes, riscos e proteção de ambientes.",
       },
       {
-        title: "Lean Six Sigma — Green Belt",
+        title: "Lean Six Sigma: Green Belt",
         issuer: "FM2S",
         description: "Melhoria contínua e redução de desperdícios.",
       },
@@ -304,7 +299,7 @@ const certificateGroupsPt: CertificateGroup[] = [
         description: "Análise, criatividade e resolução de problemas.",
       },
       {
-        title: "Inglês B1 — MET",
+        title: "Inglês B1: MET",
         issuer: "MET",
         description: "Comunicação e leitura em contexto profissional.",
       },
@@ -318,7 +313,7 @@ const certificateGroupsEn: CertificateGroup[] = [
     accent: "violet",
     items: [
       {
-        title: "Azure Pipelines — CI/CD, Docker and Kubernetes",
+        title: "Azure Pipelines: CI/CD, Docker and Kubernetes",
         issuer: "Udemy",
         description: "CI/CD, containers and orchestration in Azure DevOps.",
       },
@@ -390,7 +385,7 @@ const certificateGroupsEn: CertificateGroup[] = [
         description: "Networks, risks and environment protection.",
       },
       {
-        title: "Lean Six Sigma — Green Belt",
+        title: "Lean Six Sigma: Green Belt",
         issuer: "FM2S",
         description: "Continuous improvement and waste reduction.",
       },
@@ -405,7 +400,7 @@ const certificateGroupsEn: CertificateGroup[] = [
         description: "Analysis, creativity and problem solving.",
       },
       {
-        title: "English B1 — MET",
+        title: "English B1: MET",
         issuer: "MET",
         description: "Communication and reading in a professional context.",
       },
@@ -419,16 +414,17 @@ const profilePt: PresentationContent["profile"] = {
   education: "Sistemas de Informação",
   location: "Guarulhos · SP",
   summary:
-    "Desenvolvedor Full Stack com base em Sistemas de Informação, foco em aplicações web, APIs e evolução contínua de produtos.",
+    "Desenvolvedor Full Stack com base em Sistemas de Informação, foco em aplicações web, APIs, integrações de pagamento e observabilidade.",
   current: {
     company: "REVIO Tecnologia",
     role: "Desenvolvedor Full Stack",
-    period: "Jan/2025 – Atual",
-    description: "Atuação full stack na evolução de produtos digitais.",
+    period: "07/2025 - Atual",
+    description:
+      "Atuação full stack na evolução de produtos digitais, com foco em APIs, pagamentos e observabilidade.",
     highlights: [
-      "Desenvolvimento e sustentação de aplicações web e APIs.",
-      "Evolução de produtos, performance e débitos técnicos.",
-      "CI/CD, Git e colaboração com o time de produto.",
+      "Desenvolvimento Full Stack de aplicações web e APIs REST com Python, FastAPI, React e TypeScript.",
+      "Criação de API de métricas e telemetria: +15 mil requisições/dia e picos de 45 usuários simultâneos.",
+      "Cloudflare (DNS, Tunnel, acesso às APIs e segurança), Docker, CI/CD e bancos PostgreSQL, MongoDB e Elasticsearch.",
     ],
   },
   graduation: {
@@ -468,20 +464,20 @@ const profilePt: PresentationContent["profile"] = {
       description: "Estudo contínuo aplicado em projetos reais.",
     },
   ],
-  stack: [
-    "PHP",
-    "JavaScript / TypeScript",
-    "Python",
-    "SQL",
-    "Docker",
-    "MySQL",
-    "React",
-    "Tailwind",
-    "Git",
-    "GitHub Actions",
-    "CI/CD",
-  ],
 };
+
+export const profileTechs = [
+  { name: "Python", icon: "img-home/icon-skills/hard-skills/python.svg" },
+  { name: "FastAPI", icon: "img-home/icon-skills/framework/fastapi.svg" },
+  { name: "TypeScript", icon: "img-home/icon-skills/hard-skills/typescript.svg" },
+  { name: "React", icon: "img-home/icon-skills/framework/React.png" },
+  { name: "Next.js", icon: "img-home/icon-skills/framework/next_js.png" },
+  { name: "Node.js", icon: "img-home/icon-skills/framework/nodejs.svg" },
+  { name: "PostgreSQL", icon: "img-home/icon-skills/database/postgresql.svg" },
+  { name: "Elasticsearch", icon: "img-home/icon-skills/database/elasticsearch.svg" },
+  { name: "Cloudflare", icon: "img-home/icon-skills/devops/cloudflare.svg" },
+  { name: "CI/CD", icon: "img-home/icon-skills/devops/cicd.svg" },
+];
 
 const profileEn: PresentationContent["profile"] = {
   name: "Rhyan Lemos Silveira",
@@ -489,16 +485,17 @@ const profileEn: PresentationContent["profile"] = {
   education: "Information Systems",
   location: "Guarulhos · SP",
   summary:
-    "Full Stack Developer with a background in Information Systems, focused on web applications, APIs and continuous product evolution.",
+    "Full Stack Developer with a background in Information Systems, focused on web applications, APIs, payment integrations and observability.",
   current: {
     company: "REVIO Tecnologia",
     role: "Full Stack Developer",
-    period: "Jan/2025 – Current",
-    description: "Full stack work on the evolution of digital products.",
+    period: "07/2025 - Current",
+    description:
+      "Full stack work on the evolution of digital products, focused on APIs, payments and observability.",
     highlights: [
-      "Development and support of web applications and APIs.",
-      "Product evolution, performance and technical debt.",
-      "CI/CD, Git and collaboration with the product team.",
+      "Full Stack development of web applications and REST APIs with Python, FastAPI, React and TypeScript.",
+      "Built a metrics and telemetry API: 15k+ requests/day and peaks of 45 concurrent users.",
+      "Cloudflare (DNS, Tunnel, API access and security), Docker, CI/CD and PostgreSQL, MongoDB and Elasticsearch databases.",
     ],
   },
   graduation: {
@@ -538,31 +535,18 @@ const profileEn: PresentationContent["profile"] = {
       description: "Continuous study applied to real projects.",
     },
   ],
-  stack: [
-    "PHP",
-    "JavaScript / TypeScript",
-    "Python",
-    "SQL",
-    "Docker",
-    "MySQL",
-    "React",
-    "Tailwind",
-    "Git",
-    "GitHub Actions",
-    "CI/CD",
-  ],
 };
 
 const skillGroupsPt = [
   { label: "Linguagens", items: ["PHP", "Python", "JavaScript / TypeScript"] },
-  { label: "Cloud & DevOps", items: ["Docker", "GitHub Actions", "CI/CD", "Azure"] },
-  { label: "Web & Dados", items: ["React", "Tailwind", "APIs REST", "SQL"] },
+  { label: "Cloud & DevOps", items: ["Docker", "CI/CD", "Cloudflare", "Azure"] },
+  { label: "Web & Dados", items: ["React", "FastAPI", "APIs REST", "PostgreSQL"] },
 ];
 
 const skillGroupsEn = [
   { label: "Languages", items: ["PHP", "Python", "JavaScript / TypeScript"] },
-  { label: "Cloud & DevOps", items: ["Docker", "GitHub Actions", "CI/CD", "Azure"] },
-  { label: "Web & Data", items: ["React", "Tailwind", "REST APIs", "SQL"] },
+  { label: "Cloud & DevOps", items: ["Docker", "CI/CD", "Cloudflare", "Azure"] },
+  { label: "Web & Data", items: ["React", "FastAPI", "REST APIs", "PostgreSQL"] },
 ];
 
 const metricsPt: PresentationContent["metrics"] = [
@@ -575,7 +559,7 @@ const metricsPt: PresentationContent["metrics"] = [
   {
     title: "Visão crítica",
     description:
-      "Acompanhar o progresso de perto, identificar falhas e transformar inconsistências em oportunidades de melhoria.",
+      "Acompanhar o progresso de perto, identificar falhas e corrigir o que está inconsistente.",
     accent: "violet",
   },
   {
@@ -596,7 +580,7 @@ const metricsEn: PresentationContent["metrics"] = [
   {
     title: "Critical view",
     description:
-      "Closely track progress, identify flaws and turn inconsistencies into opportunities for improvement.",
+      "Closely track progress, identify flaws and fix what is inconsistent.",
     accent: "violet",
   },
   {
@@ -678,7 +662,7 @@ const competencyMatrixEn: PresentationContent["competencyMatrix"] = [
 const roadmapPt: PresentationContent["roadmap"] = [
   {
     phase: "Fase inicial",
-    period: "1 – 3 meses",
+    period: "1 - 3 meses",
     title: "Execução & eficiência",
     outcome: "Ganhar autonomia e consistência técnica.",
     items: [
@@ -691,7 +675,7 @@ const roadmapPt: PresentationContent["roadmap"] = [
   },
   {
     phase: "Fase intermediária",
-    period: "3 – 6 meses",
+    period: "3 - 6 meses",
     title: "Domínio técnico & IA",
     outcome: "Ser referência técnica em automação e IA.",
     items: [
@@ -704,7 +688,7 @@ const roadmapPt: PresentationContent["roadmap"] = [
   },
   {
     phase: "Fase avançada",
-    period: "6 – 12 meses",
+    period: "6 - 12 meses",
     title: "Gestão & mentoria",
     outcome: "Liderar pessoas e projetos de ponta a ponta.",
     items: [
@@ -720,7 +704,7 @@ const roadmapPt: PresentationContent["roadmap"] = [
 const roadmapEn: PresentationContent["roadmap"] = [
   {
     phase: "Initial phase",
-    period: "1 – 3 months",
+    period: "1 - 3 months",
     title: "Execution & efficiency",
     outcome: "Gain autonomy and technical consistency.",
     items: [
@@ -733,7 +717,7 @@ const roadmapEn: PresentationContent["roadmap"] = [
   },
   {
     phase: "Intermediate phase",
-    period: "3 – 6 months",
+    period: "3 - 6 months",
     title: "Technical mastery & AI",
     outcome: "Become a technical reference in automation and AI.",
     items: [
@@ -746,7 +730,7 @@ const roadmapEn: PresentationContent["roadmap"] = [
   },
   {
     phase: "Advanced phase",
-    period: "6 – 12 months",
+    period: "6 - 12 months",
     title: "Management & mentoring",
     outcome: "Lead people and projects end to end.",
     items: [
@@ -853,7 +837,8 @@ const en: PresentationContent = {
 
 export const presentation: Record<Lang, PresentationContent> = { pt, en };
 
-export const portfolioUrl =
-  "https://portifolio-e232-83ywbv1he-rhyans-projects-36b8ad89.vercel.app/";
+export const portfolioUrl = "https://rhyanportifolio.vercel.app/";
+export const portfolioUrlEn =
+  "https://rhyanportifolio.vercel.app/?lang=en";
 
 export const email = "rhyan05@outlook.com";

@@ -12,7 +12,7 @@ const pt: Talk[] = [
       "Maior evento de tecnologia e inovação do setor financeiro da América Latina, com conteúdos sobre IA, cloud, dados e o futuro do mercado.",
   },
   {
-    title: "Ciclo de Palestras e Painel de Debate — Inovação e Tecnologia",
+    title: "Ciclo de Palestras e Painel de Debate: Inovação e Tecnologia",
     event: "ENIAC Innovation Fest",
     year: "2025",
     image: "/img-home/palestras/eniac-innovation-fest.jpg",
@@ -70,7 +70,7 @@ const en: Talk[] = [
       "The largest technology and innovation event in Latin America's financial sector, with content on AI, cloud, data and the future of the market.",
   },
   {
-    title: "Lecture Series and Panel Debate — Innovation and Technology",
+    title: "Lecture Series and Panel Debate: Innovation and Technology",
     event: "ENIAC Innovation Fest",
     year: "2025",
     image: "/img-home/palestras/eniac-innovation-fest.jpg",

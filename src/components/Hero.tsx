@@ -4,17 +4,13 @@ import { useLanguage } from "../i18n/LanguageProvider";
 
 const HeroScene = lazy(() => import("./HeroScene"));
 
-const floatingTechs = [
-  {
-    name: "React",
-    icon: "/img-home/icon-skills/framework/React.png",
-    className: "-right-4 -top-2 animate-float sm:-right-8",
-  },
-  {
-    name: "TypeScript",
-    icon: "/img-home/icon-skills/hard-skills/typescript.svg",
-    className: "-left-4 bottom-16 animate-float-slow sm:-left-10 [animation-delay:1.4s]",
-  },
+const topLanguages = [
+  { name: "TypeScript", icon: "/img-home/icon-skills/hard-skills/typescript.svg" },
+  { name: "Python", icon: "/img-home/icon-skills/hard-skills/python.svg" },
+  { name: "JavaScript", icon: "/img-home/icon-skills/hard-skills/javascript.png" },
+  { name: "PHP", icon: "/img-home/icon-skills/hard-skills/php.png" },
+  { name: "Go", icon: "/img-home/icon-skills/hard-skills/go.svg" },
+  { name: "Rust", icon: "/img-home/icon-skills/hard-skills/rust.svg" },
 ];
 
 export function Hero() {
@@ -151,31 +147,35 @@ export function Hero() {
             className="absolute h-[355px] w-[355px] rounded-full border border-violet/20 animate-spin-reverse"
           />
 
-          <div
-            ref={portraitRef}
-            onPointerMove={tiltPortrait}
-            onPointerLeave={resetPortrait}
-            className="group relative rounded-full bg-[conic-gradient(from_0deg,#2ef2b6,#9be8ff,#8b5cf6,#ff4d8d,#2ef2b6)] p-[3px] shadow-[0_0_70px_-12px_rgba(46,242,182,0.65)] transition-transform duration-200 ease-out will-change-transform"
-          >
-            <img
-              src="/img-home/eu/rhyan.png"
-              alt="Rhyan Lemos"
-              className="h-[250px] w-[250px] rounded-full border-4 border-ink object-cover max-md:h-[215px] max-md:w-[215px]"
-            />
-            <div className="absolute inset-x-6 -bottom-4 rounded-full border border-white/15 bg-night/90 px-4 py-2 text-center text-[0.82rem] font-semibold text-mint shadow-lg backdrop-blur-md">
-              {t.hero.badge}
-            </div>
-          </div>
-
-          {floatingTechs.map((tech) => (
+          <div className="flex flex-col items-center">
             <div
-              key={tech.name}
-              className={`absolute flex items-center gap-2 rounded-full border border-white/15 bg-night/85 px-3 py-2 text-[0.78rem] font-semibold text-fg shadow-xl backdrop-blur-md ${tech.className}`}
+              ref={portraitRef}
+              onPointerMove={tiltPortrait}
+              onPointerLeave={resetPortrait}
+              className="group relative rounded-full bg-[conic-gradient(from_0deg,#2ef2b6,#9be8ff,#8b5cf6,#ff4d8d,#2ef2b6)] p-[3px] shadow-[0_0_70px_-12px_rgba(46,242,182,0.65)] transition-transform duration-200 ease-out will-change-transform"
             >
-              <img src={tech.icon} alt="" className="h-4 w-4 object-contain" />
-              {tech.name}
+              <img
+                src="/img-home/eu/rhyan.png"
+                alt="Rhyan Lemos"
+                className="h-[250px] w-[250px] rounded-full border-4 border-ink object-cover max-md:h-[215px] max-md:w-[215px]"
+              />
+              <div className="absolute inset-x-6 -bottom-4 rounded-full border border-white/15 bg-night/90 px-4 py-2 text-center text-[0.82rem] font-semibold text-mint shadow-lg backdrop-blur-md">
+                {t.hero.badge}
+              </div>
             </div>
-          ))}
+
+            <ul className="mt-9 flex flex-wrap items-center justify-center gap-2">
+              {topLanguages.map((language) => (
+                <li
+                  key={language.name}
+                  className="flex items-center gap-1.5 rounded-full border border-white/15 bg-night/85 px-2.5 py-1.5 text-[0.75rem] font-semibold text-fg shadow-lg backdrop-blur-md"
+                >
+                  <img src={language.icon} alt="" className="h-4 w-4 object-contain" />
+                  {language.name}
+                </li>
+              ))}
+            </ul>
+          </div>
         </div>
       </div>
 

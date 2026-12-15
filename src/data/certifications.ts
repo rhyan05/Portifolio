@@ -33,14 +33,14 @@ const pt: Certification[] = [
     category: "cloud",
   },
   {
-    title: "Simulado Preparatório — Exame AZ-204",
+    title: "Simulado Preparatório: Exame AZ-204",
     issuer: "Microsoft · DIO",
     year: "2025",
     image: "/img-home/certifications/dio-simulado-az204.jpg",
     category: "cloud",
   },
   {
-    title: "Azure Pipelines — CI/CD, Docker e Kubernetes no Azure DevOps",
+    title: "Azure Pipelines: CI/CD, Docker e Kubernetes no Azure DevOps",
     issuer: "Udemy",
     year: "10/2026",
     image: "/img-home/certifications/azure-pipelines-cicd.jpg",
@@ -169,7 +169,7 @@ const pt: Certification[] = [
     category: "management",
   },
   {
-    title: "Michigan English Test (MET) — B1",
+    title: "Michigan English Test (MET): B1",
     issuer: "MET",
     year: "2024",
     image: "/img-home/certifications/met-ingles-b1.jpg",
@@ -207,14 +207,14 @@ const en: Certification[] = [
     category: "cloud",
   },
   {
-    title: "Practice Exam — AZ-204",
+    title: "Practice Exam: AZ-204",
     issuer: "Microsoft · DIO",
     year: "2025",
     image: "/img-home/certifications/dio-simulado-az204.jpg",
     category: "cloud",
   },
   {
-    title: "Azure Pipelines — CI/CD, Docker and Kubernetes on Azure DevOps",
+    title: "Azure Pipelines: CI/CD, Docker and Kubernetes on Azure DevOps",
     issuer: "Udemy",
     year: "10/2026",
     image: "/img-home/certifications/azure-pipelines-cicd.jpg",
@@ -343,7 +343,7 @@ const en: Certification[] = [
     category: "management",
   },
   {
-    title: "Michigan English Test (MET) — B1",
+    title: "Michigan English Test (MET): B1",
     issuer: "MET",
     year: "2024",
     image: "/img-home/certifications/met-ingles-b1.jpg",

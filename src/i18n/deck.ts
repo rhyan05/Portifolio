@@ -97,7 +97,7 @@ const pt = {
     title1: "Vamos",
     title2: "conversar?",
     description:
-      "Obrigado por acompanhar minha trajetória. O portfólio completo, projetos e formas de contato estão online.",
+      "Obrigado por acompanhar. O portfólio, projetos e formas de contato estão online.",
     notes:
       "Fechamento: obrigado, contatos e link do portfólio online.",
   },
@@ -201,7 +201,7 @@ const en: DeckText = {
     title1: "Let's",
     title2: "talk?",
     description:
-      "Thank you for following my journey. The complete portfolio, projects and contact information are online.",
+      "Thanks for following along. The portfolio, projects and contact details are online.",
     notes: "Closing: thank you, contacts and the online portfolio link.",
   },
   underConstruction: "Slide under construction.",

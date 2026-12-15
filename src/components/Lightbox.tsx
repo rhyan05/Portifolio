@@ -1,5 +1,6 @@
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import { useLanguage } from "../i18n/LanguageProvider";
+import { Spinner } from "./Spinner";
 
 export interface LightboxImage {
   src: string;
@@ -8,6 +9,11 @@ export interface LightboxImage {
 
 export function Lightbox({ image, onClose }: { image: LightboxImage | null; onClose: () => void }) {
   const { t } = useLanguage();
+  const [loaded, setLoaded] = useState(false);
+
+  useEffect(() => {
+    setLoaded(false);
+  }, [image?.src]);
 
   useEffect(() => {
     if (!image) return;
@@ -42,12 +48,21 @@ export function Lightbox({ image, onClose }: { image: LightboxImage | null; onCl
       >
         &times;
       </button>
-      <img
-        src={image.src}
-        alt={image.alt}
-        className="max-h-[90vh] max-w-[92vw] rounded-2xl border border-white/10 object-contain shadow-[0_40px_120px_-30px_rgba(0,0,0,0.9)]"
+      <div
+        className="relative flex max-h-[90vh] max-w-[92vw] items-center justify-center"
         onClick={(event) => event.stopPropagation()}
-      />
+      >
+        {!loaded && <Spinner className="absolute" />}
+        <img
+          key={image.src}
+          src={image.src}
+          alt={image.alt}
+          onLoad={() => setLoaded(true)}
+          className={`max-h-[90vh] max-w-[92vw] rounded-2xl border border-white/10 object-contain shadow-[0_40px_120px_-30px_rgba(0,0,0,0.9)] transition-opacity duration-300 ${
+            loaded ? "opacity-100" : "opacity-0"
+          }`}
+        />
+      </div>
     </div>
   );
 }

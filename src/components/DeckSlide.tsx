@@ -2,7 +2,7 @@
 import type { ReactNode } from "react";
 import { certificationTotal } from "../data/certifications";
 import { timeline } from "../data/timeline";
-import { email, portfolioUrl, presentation } from "../data/presentation";
+import { email, portfolioUrl, portfolioUrlEn, presentation, profileTechs } from "../data/presentation";
 import type { Accent, DeckSlide as DeckSlideData } from "../data/presentation";
 import { deckText } from "../i18n/deck";
 import { useLanguage } from "../i18n/LanguageProvider";
@@ -152,6 +152,15 @@ function Chip({ children, className = "" }: { children: ReactNode; className?: s
   );
 }
 
+const coverLanguages = [
+  { name: "TypeScript", icon: "/img-home/icon-skills/hard-skills/typescript.svg" },
+  { name: "Python", icon: "/img-home/icon-skills/hard-skills/python.svg" },
+  { name: "JavaScript", icon: "/img-home/icon-skills/hard-skills/javascript.png" },
+  { name: "PHP", icon: "/img-home/icon-skills/hard-skills/php.png" },
+  { name: "Go", icon: "/img-home/icon-skills/hard-skills/go.svg" },
+  { name: "Rust", icon: "/img-home/icon-skills/hard-skills/rust.svg" },
+];
+
 function CoverSlide() {
   const { lang } = useLanguage();
   const deck = deckText[lang];
@@ -184,28 +193,29 @@ function CoverSlide() {
           <div className="absolute h-[345px] w-[345px] animate-spin-slow rounded-full border border-dashed border-mint/25" />
           <div className="absolute h-[385px] w-[385px] animate-spin-reverse rounded-full border border-violet/20" />
 
-          <div className="relative rounded-full bg-[conic-gradient(from_0deg,#2ef2b6,#9be8ff,#8b5cf6,#ff4d8d,#2ef2b6)] p-[3px] shadow-[0_0_60px_-12px_rgba(46,242,182,0.6)]">
-            <img
-              src="/img-home/eu/rhyan.png"
-              alt="Rhyan Lemos"
-              className="h-[300px] w-[300px] rounded-full border-4 border-ink object-cover"
-            />
-            <span className="absolute inset-x-8 -bottom-4 rounded-full border border-white/15 bg-night/90 px-4 py-2 text-center text-[10px] font-semibold text-mint backdrop-blur-md">
-              Full Stack Developer
-            </span>
-          </div>
+          <div className="flex flex-col items-center">
+            <div className="relative rounded-full bg-[conic-gradient(from_0deg,#2ef2b6,#9be8ff,#8b5cf6,#ff4d8d,#2ef2b6)] p-[3px] shadow-[0_0_60px_-12px_rgba(46,242,182,0.6)]">
+              <img
+                src="/img-home/eu/rhyan.png"
+                alt="Rhyan Lemos"
+                className="h-[300px] w-[300px] rounded-full border-4 border-ink object-cover"
+              />
+              <span className="absolute inset-x-8 -bottom-4 rounded-full border border-white/15 bg-night/90 px-4 py-2 text-center text-[10px] font-semibold text-mint backdrop-blur-md">
+                Full Stack Developer
+              </span>
+            </div>
 
-          <div className="absolute -right-2 top-6 flex items-center gap-1.5 rounded-full border border-white/15 bg-night/85 px-3 py-1.5 text-[10px] font-semibold shadow-xl backdrop-blur-md">
-            <img src="/img-home/icon-skills/framework/React.png" alt="" className="h-3.5 w-3.5" />
-            React
-          </div>
-          <div className="absolute -left-6 bottom-16 flex items-center gap-1.5 rounded-full border border-white/15 bg-night/85 px-3 py-1.5 text-[10px] font-semibold shadow-xl backdrop-blur-md">
-            <img
-              src="/img-home/icon-skills/hard-skills/typescript.svg"
-              alt=""
-              className="h-3.5 w-3.5"
-            />
-            TypeScript
+            <div className="mt-8 flex max-w-[360px] flex-wrap items-center justify-center gap-1.5">
+              {coverLanguages.map((language) => (
+                <span
+                  key={language.name}
+                  className="flex items-center gap-1.5 rounded-full border border-white/15 bg-night/85 px-2.5 py-1 text-[10px] font-semibold text-fg shadow-lg backdrop-blur-md"
+                >
+                  <img src={language.icon} alt="" className="h-3 w-3 object-contain" />
+                  {language.name}
+                </span>
+              ))}
+            </div>
           </div>
         </div>
       </div>
@@ -235,9 +245,15 @@ function ProfileSlide() {
         <div className="flex flex-col gap-4">
           <div>
             <p className="text-[14px] leading-relaxed text-muted">{profile.summary}</p>
-            <div className="mt-4 flex flex-wrap gap-1.5">
-              {profile.stack.map((item) => (
-                <Chip key={item}>{item}</Chip>
+            <div className="mt-4 grid grid-cols-2 gap-1.5">
+              {profileTechs.map((tech) => (
+                <span
+                  key={tech.name}
+                  className="flex items-center gap-1.5 rounded-lg border border-white/10 bg-white/5 px-2 py-1 text-[9.5px] font-medium text-fg/85"
+                >
+                  <img src={`/${tech.icon}`} alt="" className="h-3.5 w-3.5 object-contain" />
+                  {tech.name}
+                </span>
               ))}
             </div>
           </div>
@@ -779,9 +795,8 @@ function LinkIcon({ link }: { link: { icon: string; invert?: boolean } }) {
   if (link.icon === "blog") {
     return (
       <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-white/5 text-mint">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
-          <path d="M12 20h9" />
-          <path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z" />
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M13.54 12a6.8 6.8 0 0 1-6.77 6.82A6.8 6.8 0 0 1 0 12a6.8 6.8 0 0 1 6.77-6.82A6.8 6.8 0 0 1 13.54 12Zm7.42 0c0 3.54-1.51 6.42-3.38 6.42-1.87 0-3.39-2.88-3.39-6.42s1.52-6.42 3.39-6.42 3.38 2.88 3.38 6.42M24 12c0 3.17-.53 5.75-1.19 5.75-.66 0-1.19-2.58-1.19-5.75s.53-5.75 1.19-5.75C23.47 6.25 24 8.83 24 12Z" />
         </svg>
       </span>
     );
@@ -805,7 +820,7 @@ function LinksSlide() {
 
   return (
     <SlideFrame
-      number={11}
+      number={9}
       title={deck.links.title}
       subtitle={deck.links.subtitle}
     >
@@ -840,6 +855,7 @@ function LinksSlide() {
 function ClosingSlide() {
   const { lang } = useLanguage();
   const deck = deckText[lang];
+  const siteUrl = lang === "en" ? portfolioUrlEn : portfolioUrl;
 
   return (
     <div className="relative flex h-full w-full flex-col overflow-hidden bg-ink text-fg">
@@ -851,7 +867,7 @@ function ClosingSlide() {
         R
       </span>
 
-      <SlideTopBar number={12} />
+      <SlideTopBar number={10} />
 
       <div className="relative flex flex-1 flex-col items-center justify-center px-16 text-center">
         <span className="inline-flex items-center rounded-full border border-mint/25 bg-mint/10 px-3 py-1.5 text-[9px] font-semibold uppercase tracking-[0.22em] text-mint">
@@ -870,7 +886,14 @@ function ClosingSlide() {
           <Chip>github.com/rhyan05</Chip>
         </div>
 
-        <p className="mt-5 max-w-[700px] break-all text-[8px] text-muted/70">{portfolioUrl}</p>
+        <a
+          href={siteUrl}
+          target="_blank"
+          rel="noreferrer"
+          className="mt-5 max-w-[700px] break-all text-[8px] text-muted/70 transition-colors hover:text-mint"
+        >
+          {siteUrl}
+        </a>
       </div>
     </div>
   );
