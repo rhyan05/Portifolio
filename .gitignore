@@ -4,3 +4,7 @@ dist/
 *.local
 documentos/
 .serena/
+
+# geradores de CV/slides (mantidos apenas no portfolio-completo)
+scripts/
+resume/
