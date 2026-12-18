@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
+    "check": "node tests/check-terminal-previews.mjs",
     "preview": "vite preview"
   },
   "dependencies": {
