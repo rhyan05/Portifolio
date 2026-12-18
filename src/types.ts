@@ -1,5 +1,10 @@
 export type ProjectCategory = "frontend" | "backend" | "machine-learning" | "tools";
 
+export interface ProjectPreview {
+  start?: number;
+  end?: number;
+}
+
 export interface Project {
   title: string;
   category: ProjectCategory;
@@ -8,6 +13,7 @@ export interface Project {
   tech: string[];
   github?: string;
   demo?: string;
+  preview?: ProjectPreview;
 }
 
 export type SkillLevel = "basic" | "intermediate" | "advanced";

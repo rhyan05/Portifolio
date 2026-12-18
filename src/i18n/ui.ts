@@ -134,6 +134,10 @@ const pt = {
     sourceCode: "Código Fonte",
     demo: "Demo",
     openDemo: "Abrir demo de",
+    preview: "Preview",
+    previewAria: "Reproduzir preview de",
+    closePreview: "Fechar preview de",
+    closePreviewShort: "Fechar",
   },
   talks: {
     eyebrow: "Comunidade",
@@ -319,6 +323,10 @@ const en: Ui = {
     sourceCode: "Source Code",
     demo: "Demo",
     openDemo: "Open demo of",
+    preview: "Preview",
+    previewAria: "Play preview of",
+    closePreview: "Close preview of",
+    closePreviewShort: "Close",
   },
   talks: {
     eyebrow: "Community",
