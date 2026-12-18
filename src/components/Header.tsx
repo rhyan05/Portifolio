@@ -3,7 +3,13 @@ import { useLanguage } from "../i18n/LanguageProvider";
 import { useMotion } from "../hooks/useMotion";
 import type { Lang } from "../i18n/types";
 
-export function Header({ hidden }: { hidden: boolean }) {
+interface HeaderProps {
+  hidden: boolean;
+  terminalOpen: boolean;
+  onToggleTerminal: () => void;
+}
+
+export function Header({ hidden, terminalOpen, onToggleTerminal }: HeaderProps) {
   const { lang, setLang, t } = useLanguage();
   const { enabled: motionEnabled, toggle: toggleMotion } = useMotion();
   const [menuOpen, setMenuOpen] = useState(false);
@@ -90,6 +96,37 @@ export function Header({ hidden }: { hidden: boolean }) {
         </nav>
 
         <div className="flex shrink-0 items-center gap-2 md:-mr-10">
+          <button
+            type="button"
+            onClick={onToggleTerminal}
+            aria-pressed={terminalOpen}
+            aria-label={terminalOpen ? t.terminal.toggleClose : t.terminal.toggleOpen}
+            title={terminalOpen ? t.terminal.toggleClose : t.terminal.toggleOpen}
+            className={`flex h-9 cursor-pointer items-center gap-1.5 rounded-full border px-3 text-[0.76rem] font-semibold transition-colors ${
+              terminalOpen
+                ? "border-mint/40 bg-mint/15 text-mint"
+                : "border-white/10 bg-white/5 text-muted hover:text-fg"
+            }`}
+          >
+            <svg
+              aria-hidden="true"
+              width="14"
+              height="14"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            >
+              <polyline points="4 17 10 11 4 5" />
+              <line x1="12" y1="19" x2="20" y2="19" />
+            </svg>
+            <span className="hidden xl:inline">
+              {terminalOpen ? t.terminal.shortClose : t.terminal.shortOpen}
+            </span>
+          </button>
+
           <button
             type="button"
             onClick={toggleMotion}
