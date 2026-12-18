@@ -46,12 +46,12 @@ export function Header({ hidden, terminalOpen, onToggleTerminal }: HeaderProps) 
         className="scroll-progress absolute inset-x-0 bottom-0 h-[2px] origin-left bg-gradient-to-r from-mint via-violet to-magenta"
       />
 
-      <div className="relative mx-auto flex max-w-[1200px] items-center justify-between gap-4 px-5 py-3.5 max-lg:py-3">
+      <div className="relative mx-auto flex max-w-[1200px] items-center justify-between gap-2 px-3 py-3.5 sm:gap-4 sm:px-5 max-lg:py-3">
         <a
           href="#home"
-          className="group flex shrink-0 items-center gap-2 text-[1.45rem] font-bold tracking-tight text-fg"
+          className="group flex shrink-0 items-center gap-1.5 text-[1.25rem] font-bold tracking-tight text-fg sm:gap-2 sm:text-[1.45rem]"
         >
-          <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-gradient-to-br from-mint via-violet to-magenta text-[0.95rem] font-black text-ink shadow-[0_0_24px_-4px_rgba(46,242,182,0.7)] transition-transform duration-300 group-hover:rotate-6">
+          <span className="flex h-7 w-7 items-center justify-center rounded-xl bg-gradient-to-br from-mint via-violet to-magenta text-[0.85rem] font-black text-ink shadow-[0_0_24px_-4px_rgba(46,242,182,0.7)] transition-transform duration-300 group-hover:rotate-6 sm:h-8 sm:w-8 sm:text-[0.95rem]">
             R
           </span>
           <span>
@@ -95,14 +95,14 @@ export function Header({ hidden, terminalOpen, onToggleTerminal }: HeaderProps) 
           </ul>
         </nav>
 
-        <div className="flex shrink-0 items-center gap-2 md:-mr-10">
+        <div className="flex shrink-0 items-center gap-1.5 sm:gap-2 md:-mr-10">
           <button
             type="button"
             onClick={onToggleTerminal}
             aria-pressed={terminalOpen}
             aria-label={terminalOpen ? t.terminal.toggleClose : t.terminal.toggleOpen}
             title={terminalOpen ? t.terminal.toggleClose : t.terminal.toggleOpen}
-            className={`flex h-9 cursor-pointer items-center gap-1.5 rounded-full border px-3 text-[0.76rem] font-semibold transition-colors ${
+            className={`flex h-9 w-9 cursor-pointer items-center justify-center gap-1.5 rounded-full border px-0 text-[0.76rem] font-semibold transition-colors xl:w-auto xl:px-3 ${
               terminalOpen
                 ? "border-mint/40 bg-mint/15 text-mint"
                 : "border-white/10 bg-white/5 text-muted hover:text-fg"
@@ -169,7 +169,7 @@ export function Header({ hidden, terminalOpen, onToggleTerminal }: HeaderProps) 
               strokeWidth="2"
               strokeLinecap="round"
               strokeLinejoin="round"
-              className="ml-1.5 mr-0.5 text-muted"
+              className="ml-1.5 mr-0.5 hidden shrink-0 text-muted sm:block"
             >
               <path d="m5 8 6 6" />
               <path d="m4 14 6-6 2-3" />
@@ -184,7 +184,7 @@ export function Header({ hidden, terminalOpen, onToggleTerminal }: HeaderProps) 
                 type="button"
                 onClick={() => setLang(language)}
                 aria-pressed={lang === language}
-                className={`cursor-pointer rounded-full px-2.5 py-1 text-[0.72rem] font-bold uppercase tracking-wide transition-colors ${
+                className={`cursor-pointer rounded-full px-1.5 py-1 text-[0.72rem] font-bold uppercase tracking-wide transition-colors sm:px-2.5 ${
                   lang === language ? "bg-mint text-ink" : "text-muted hover:text-fg"
                 }`}
               >
@@ -197,7 +197,7 @@ export function Header({ hidden, terminalOpen, onToggleTerminal }: HeaderProps) 
             type="button"
             aria-label={menuOpen ? t.nav.closeMenu : t.nav.menu}
             aria-expanded={menuOpen}
-            className="hidden cursor-pointer flex-col justify-center gap-1.5 rounded-lg border border-white/10 bg-white/5 p-2 max-lg:flex"
+            className="hidden cursor-pointer flex-col justify-center gap-1.5 rounded-lg border border-white/10 bg-white/5 p-1.5 max-lg:flex sm:p-2"
             onClick={() => setMenuOpen((open) => !open)}
           >
             <span
