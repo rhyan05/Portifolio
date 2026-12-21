@@ -3,6 +3,15 @@ import type { Project } from "../types";
 
 const pt: Project[] = [
   {
+    title: "Organizador de Tarefas (TCC)",
+    category: "backend",
+    image: "/img-home/project/back-end/organizador-tarefas.png",
+    description:
+      "Plataforma de acompanhamento e registro de serviços empresariais: Kanban por equipe, histórico imutável de alterações, métricas de SLA e tempo de ciclo, dashboard gerencial e perfis de acesso. Monorepo com API Express + Prisma + SQLite, SPA em React e deploy via Docker.",
+    tech: ["React", "TypeScript", "Node.js", "Prisma", "SQLite", "Docker"],
+    github: "https://github.com/rhyan05/Acompanhamento-e-Registro-de-Servicos-Empresariais",
+  },
+  {
     title: "GitControl: Gerenciador Git",
     category: "tools",
     image: "/img-home/project/tools/gitcontrol.png",
@@ -111,6 +120,15 @@ const pt: Project[] = [
 ];
 
 const en: Project[] = [
+  {
+    title: "Task Organizer (Capstone Project)",
+    category: "backend",
+    image: "/img-home/project/back-end/organizador-tarefas.png",
+    description:
+      "Business service tracking and record platform: team Kanban, immutable change history, SLA and cycle time metrics, management dashboard and role-based access. Monorepo with an Express + Prisma + SQLite API, a React SPA and Docker deployment.",
+    tech: ["React", "TypeScript", "Node.js", "Prisma", "SQLite", "Docker"],
+    github: "https://github.com/rhyan05/Acompanhamento-e-Registro-de-Servicos-Empresariais",
+  },
   {
     title: "GitControl: Git Manager",
     category: "tools",
