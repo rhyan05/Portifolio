@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { youtubeId, youtubePreviewUrl } from "../src/lib/youtube.ts";
-import { resolveTerminalCommand } from "../src/lib/terminal.ts";
+import { resolveProjectFilter, resolveTerminalCommand } from "../src/lib/terminal.ts";
 
 assert.equal(youtubeId("https://youtu.be/BicotUEnj6E"), "BicotUEnj6E");
 assert.equal(youtubeId("https://www.youtube.com/watch?v=KzQmiNRJf60"), "KzQmiNRJf60");
@@ -26,5 +26,14 @@ assert.equal(resolveTerminalCommand("skills"), "stack");
 assert.equal(resolveTerminalCommand("limpar"), "clear");
 assert.equal(resolveTerminalCommand("sair"), "exit");
 assert.equal(resolveTerminalCommand("comando-desconhecido"), null);
+
+assert.equal(resolveProjectFilter("projects"), "all");
+assert.equal(resolveProjectFilter("projetos front-end"), "frontend");
+assert.equal(resolveProjectFilter("projects Front End"), "frontend");
+assert.equal(resolveProjectFilter("projects backend"), "backend");
+assert.equal(resolveProjectFilter("projetos machine learning"), "machine-learning");
+assert.equal(resolveProjectFilter("projects ml"), "machine-learning");
+assert.equal(resolveProjectFilter("projetos ferramentas"), "tools");
+assert.equal(resolveProjectFilter("projects banana"), null);
 
 console.log("terminal/preview checks ok");

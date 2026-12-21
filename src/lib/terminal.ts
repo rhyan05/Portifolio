@@ -1,3 +1,5 @@
+import type { ProjectCategory } from "../types";
+
 export type TerminalCommand =
   | "help"
   | "projects"
@@ -6,6 +8,40 @@ export type TerminalCommand =
   | "contact"
   | "clear"
   | "exit";
+
+export type ProjectFilter = "all" | ProjectCategory;
+
+const PROJECT_FILTER_ALIASES: Record<string, ProjectFilter> = {
+  all: "all",
+  todos: "all",
+  todas: "all",
+  frontend: "frontend",
+  front: "frontend",
+  backend: "backend",
+  back: "backend",
+  machinelearning: "machine-learning",
+  machine: "machine-learning",
+  ml: "machine-learning",
+  ia: "machine-learning",
+  ai: "machine-learning",
+  tools: "tools",
+  tool: "tools",
+  ferramentas: "tools",
+  ferramenta: "tools",
+};
+
+const normalize = (value: string) =>
+  value
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "");
+
+export function resolveProjectFilter(input: string): ProjectFilter | null {
+  const [, ...args] = input.trim().split(/\s+/);
+  const key = normalize(args.join("")).replace(/[^a-z]/g, "");
+  if (!key) return "all";
+  return PROJECT_FILTER_ALIASES[key] ?? null;
+}
 
 const ALIASES: Partial<Record<string, TerminalCommand>> = {
   help: "help",
@@ -30,7 +66,6 @@ const ALIASES: Partial<Record<string, TerminalCommand>> = {
 };
 
 export function resolveTerminalCommand(input: string): TerminalCommand | null {
-  const [first = ""] = input.trim().toLowerCase().split(/\s+/);
-  const key = first.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
-  return ALIASES[key] ?? null;
+  const [first = ""] = normalize(input.trim()).split(/\s+/);
+  return ALIASES[first] ?? null;
 }

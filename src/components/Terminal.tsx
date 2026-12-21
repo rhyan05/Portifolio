@@ -9,7 +9,11 @@ import {
 import { projects } from "../data/projects";
 import { skillCategories } from "../data/skills";
 import { useLanguage } from "../i18n/LanguageProvider";
-import { resolveTerminalCommand, type TerminalCommand } from "../lib/terminal";
+import {
+  resolveProjectFilter,
+  resolveTerminalCommand,
+  type TerminalCommand,
+} from "../lib/terminal";
 
 const PROMPT = "rhyan@dev:~$";
 const COMMAND_ORDER: TerminalCommand[] = [
@@ -95,12 +99,25 @@ export function Terminal({ onExit }: { onExit: () => void }) {
             </dl>
           </div>
         );
-      case "projects":
+      case "projects": {
+        const filter = resolveProjectFilter(text);
+        if (filter === null) {
+          return <p className="text-amber">{t.terminal.output.unknownFilter}</p>;
+        }
+        const list =
+          filter === "all"
+            ? projects[lang]
+            : projects[lang].filter((project) => project.category === filter);
         return (
           <div className="space-y-3">
-            <p className="text-fg">{t.terminal.output.projectsTitle}</p>
+            <p className="text-fg">
+              {t.terminal.output.projectsTitle}
+              {filter !== "all" && (
+                <span className="text-muted"> {t.projects.filters[filter]}</span>
+              )}
+            </p>
             <ul className="space-y-3">
-              {projects[lang].map((project) => (
+              {list.map((project) => (
                 <li key={project.title}>
                   <p className="text-fg">
                     {project.title}{" "}
@@ -136,6 +153,7 @@ export function Terminal({ onExit }: { onExit: () => void }) {
             </ul>
           </div>
         );
+      }
       case "stack":
         return (
           <div className="space-y-3">

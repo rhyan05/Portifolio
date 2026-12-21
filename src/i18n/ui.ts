@@ -212,10 +212,12 @@ const pt = {
       location: "Localização",
       repo: "Código",
       demo: "Demo",
+      unknownFilter:
+        "Filtro desconhecido. Use: all, frontend, backend, machine-learning ou tools. Ex.: projects frontend",
     },
     commands: {
       help: "Mostra esta ajuda",
-      projects: "Lista os projetos e seus links",
+      projects: "Lista os projetos e seus links (ex.: projects frontend)",
       stack: "Mostra as tecnologias por categoria",
       cv: "Abre o currículo em PDF",
       contact: "Mostra email, LinkedIn, GitHub e localização",
@@ -223,7 +225,7 @@ const pt = {
       exit: "Volta ao portfólio",
     },
     shortcuts: {
-      help: "ajuda",
+      help: "help",
       projects: "projetos",
       stack: "stack",
       cv: "cv",
@@ -448,10 +450,12 @@ const en: Ui = {
       location: "Location",
       repo: "Source",
       demo: "Demo",
+      unknownFilter:
+        "Unknown filter. Use: all, frontend, backend, machine-learning or tools. E.g.: projects frontend",
     },
     commands: {
       help: "Show this help",
-      projects: "List projects and their links",
+      projects: "List projects and their links (e.g.: projects frontend)",
       stack: "Show technologies by category",
       cv: "Open resume as PDF",
       contact: "Show email, LinkedIn, GitHub and location",
