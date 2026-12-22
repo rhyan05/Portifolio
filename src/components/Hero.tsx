@@ -154,11 +154,13 @@ export function Hero() {
               onPointerLeave={resetPortrait}
               className="group relative rounded-full bg-[conic-gradient(from_0deg,#2ef2b6,#9be8ff,#8b5cf6,#ff4d8d,#2ef2b6)] p-[3px] shadow-[0_0_70px_-12px_rgba(46,242,182,0.65)] transition-transform duration-200 ease-out will-change-transform"
             >
-              <img
-                src="/img-home/eu/rhyan.png"
-                alt="Rhyan Lemos"
-                className="h-[250px] w-[250px] rounded-full border-4 border-ink object-cover max-md:h-[215px] max-md:w-[215px]"
-              />
+              <div className="h-[250px] w-[250px] overflow-hidden rounded-full max-md:h-[215px] max-md:w-[215px]">
+                <img
+                  src="/img-home/eu/rhyan.png"
+                  alt="Rhyan Lemos"
+                  className="block h-full w-full rounded-full border-4 border-ink object-cover"
+                />
+              </div>
               <div className="absolute inset-x-6 -bottom-4 rounded-full border border-white/15 bg-night/90 px-4 py-2 text-center text-[0.82rem] font-semibold text-mint shadow-lg backdrop-blur-md">
                 {t.hero.badge}
               </div>

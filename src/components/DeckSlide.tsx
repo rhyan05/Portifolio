@@ -195,11 +195,13 @@ function CoverSlide() {
 
           <div className="flex flex-col items-center">
             <div className="relative rounded-full bg-[conic-gradient(from_0deg,#2ef2b6,#9be8ff,#8b5cf6,#ff4d8d,#2ef2b6)] p-[3px] shadow-[0_0_60px_-12px_rgba(46,242,182,0.6)]">
-              <img
-                src="/img-home/eu/rhyan.png"
-                alt="Rhyan Lemos"
-                className="h-[300px] w-[300px] rounded-full border-4 border-ink object-cover"
-              />
+              <div className="h-[300px] w-[300px] overflow-hidden rounded-full">
+                <img
+                  src="/img-home/eu/rhyan.png"
+                  alt="Rhyan Lemos"
+                  className="block h-full w-full rounded-full border-4 border-ink object-cover"
+                />
+              </div>
               <span className="absolute inset-x-8 -bottom-4 rounded-full border border-white/15 bg-night/90 px-4 py-2 text-center text-[10px] font-semibold text-mint backdrop-blur-md">
                 Full Stack Developer
               </span>
