@@ -477,6 +477,7 @@ export const profileTechs = [
   { name: "Elasticsearch", icon: "img-home/icon-skills/database/elasticsearch.svg" },
   { name: "Cloudflare", icon: "img-home/icon-skills/devops/cloudflare.svg" },
   { name: "CI/CD", icon: "img-home/icon-skills/devops/cicd.svg" },
+  { name: "OpenTelemetry", icon: "img-home/icon-skills/devops/opentelemetry.svg" },
 ];
 
 const profileEn: PresentationContent["profile"] = {
@@ -539,13 +540,13 @@ const profileEn: PresentationContent["profile"] = {
 
 const skillGroupsPt = [
   { label: "Linguagens", items: ["PHP", "Python", "JavaScript / TypeScript"] },
-  { label: "Cloud & DevOps", items: ["Docker", "CI/CD", "Cloudflare", "Azure"] },
+  { label: "Cloud & DevOps", items: ["Docker", "CI/CD", "Cloudflare", "Azure", "OpenTelemetry"] },
   { label: "Web & Dados", items: ["React", "FastAPI", "APIs REST", "PostgreSQL"] },
 ];
 
 const skillGroupsEn = [
   { label: "Languages", items: ["PHP", "Python", "JavaScript / TypeScript"] },
-  { label: "Cloud & DevOps", items: ["Docker", "CI/CD", "Cloudflare", "Azure"] },
+  { label: "Cloud & DevOps", items: ["Docker", "CI/CD", "Cloudflare", "Azure", "OpenTelemetry"] },
   { label: "Web & Data", items: ["React", "FastAPI", "REST APIs", "PostgreSQL"] },
 ];
 
