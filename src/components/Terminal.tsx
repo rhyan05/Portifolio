@@ -10,6 +10,12 @@ import { projects } from "../data/projects";
 import { skillCategories } from "../data/skills";
 import { useLanguage } from "../i18n/LanguageProvider";
 import {
+  askAssistant,
+  ChatApiError,
+  trimHistory,
+  type ChatMessage,
+} from "../lib/chat";
+import {
   resolveProjectFilter,
   resolveTerminalCommand,
   type TerminalCommand,
@@ -22,6 +28,7 @@ const COMMAND_ORDER: TerminalCommand[] = [
   "stack",
   "cv",
   "contact",
+  "ai",
   "clear",
   "exit",
 ];
@@ -30,6 +37,7 @@ const SHORTCUT_ORDER: TerminalCommand[] = [
   "stack",
   "cv",
   "contact",
+  "ai",
   "help",
   "clear",
   "exit",
@@ -48,6 +56,8 @@ export function Terminal({ onExit }: { onExit: () => void }) {
   const [historyIndex, setHistoryIndex] = useState(-1);
   const inputRef = useRef<HTMLInputElement>(null);
   const outputRef = useRef<HTMLDivElement>(null);
+  const aiHistory = useRef<ChatMessage[]>([]);
+  const aiPending = useRef(false);
   const nextId = useRef(1);
 
   const cvUrl =
@@ -182,6 +192,8 @@ export function Terminal({ onExit }: { onExit: () => void }) {
             </a>
           </p>
         );
+      case "ai":
+        return <p className="text-muted">{t.terminal.output.aiHint}</p>;
       case "contact":
         return (
           <div className="space-y-2">
@@ -241,10 +253,80 @@ export function Terminal({ onExit }: { onExit: () => void }) {
     const command = resolveTerminalCommand(text);
     if (command === "clear") {
       setLines([]);
+      aiHistory.current = [];
       return;
     }
     if (command === "exit") {
       onExit();
+      return;
+    }
+
+    if (command === "ai") {
+      const question = text.trim().split(/\s+/).slice(1).join(" ");
+      const aiCommandId = nextId.current++;
+      const aiOutputId = nextId.current++;
+      setLines((previous) => [
+        ...previous,
+        {
+          id: aiCommandId,
+          node: (
+            <p className="break-words">
+              <span className="text-mint">{PROMPT}</span>{" "}
+              <span className="text-fg">{text}</span>
+            </p>
+          ),
+        },
+        {
+          id: aiOutputId,
+          node: question ? (
+            <p className="text-muted">{t.terminal.output.aiThinking}</p>
+          ) : (
+            <p className="text-muted">{t.terminal.output.aiHint}</p>
+          ),
+        },
+      ]);
+      if (!question || aiPending.current) return;
+
+      aiPending.current = true;
+      const history = [...aiHistory.current, { role: "user" as const, content: question }];
+      askAssistant(history, lang)
+        .then((reply) => {
+          aiHistory.current = trimHistory([
+            ...history,
+            { role: "assistant", content: reply },
+          ]);
+          setLines((previous) =>
+            previous.map((line) =>
+              line.id === aiOutputId
+                ? {
+                    ...line,
+                    node: <p className="whitespace-pre-wrap break-words text-fg">{reply}</p>,
+                  }
+                : line,
+            ),
+          );
+        })
+        .catch((error: unknown) => {
+          setLines((previous) =>
+            previous.map((line) =>
+              line.id === aiOutputId
+                ? {
+                    ...line,
+                    node: (
+                      <p className="text-amber">
+                        {error instanceof ChatApiError
+                          ? error.message
+                          : t.terminal.output.aiError}
+                      </p>
+                    ),
+                  }
+                : line,
+            ),
+          );
+        })
+        .finally(() => {
+          aiPending.current = false;
+        });
       return;
     }
 

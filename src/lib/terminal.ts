@@ -6,6 +6,7 @@ export type TerminalCommand =
   | "stack"
   | "cv"
   | "contact"
+  | "ai"
   | "clear"
   | "exit";
 
@@ -57,6 +58,10 @@ const ALIASES: Partial<Record<string, TerminalCommand>> = {
   resume: "cv",
   contact: "contact",
   contato: "contact",
+  ai: "ai",
+  ia: "ai",
+  ask: "ai",
+  perguntar: "ai",
   clear: "clear",
   limpar: "clear",
   cls: "clear",
