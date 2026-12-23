@@ -13,6 +13,7 @@ import { Presentation } from "./components/Presentation";
 import { Contact } from "./components/Contact";
 import { Footer } from "./components/Footer";
 import { BackToTop } from "./components/BackToTop";
+import { ChatWidget } from "./components/ChatWidget";
 
 export default function App() {
   const { hidden, showBackToTop } = useScrollDirection();
@@ -38,6 +39,7 @@ export default function App() {
           <Contact />
         </main>
         <Footer />
+        <ChatWidget visible={!terminalOpen} />
         <BackToTop visible={!terminalOpen && showBackToTop} />
       </div>
       {terminalOpen && <Terminal onExit={() => setTerminalOpen(false)} />}
