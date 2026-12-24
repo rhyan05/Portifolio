@@ -86,7 +86,7 @@ export function ChatWidget({ visible }: { visible: boolean }) {
           aria-label={open ? t.chat.close : t.chat.open}
           aria-expanded={open}
           title={open ? t.chat.close : t.chat.open}
-          className="fixed bottom-24 right-6 z-50 flex h-12 w-12 items-center justify-center rounded-full border border-mint/40 bg-mint/15 text-mint shadow-[0_0_34px_-8px_rgba(46,242,182,0.8)] backdrop-blur-md transition-all duration-300 hover:bg-mint hover:text-ink"
+          className="fixed bottom-6 left-6 z-50 flex h-12 w-12 items-center justify-center rounded-full border border-mint/40 bg-mint/15 text-mint shadow-[0_0_34px_-8px_rgba(46,242,182,0.8)] backdrop-blur-md transition-all duration-300 hover:bg-mint hover:text-ink"
         >
           {open ? (
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" aria-hidden="true">
@@ -105,7 +105,7 @@ export function ChatWidget({ visible }: { visible: boolean }) {
         <section
           role="dialog"
           aria-label={t.chat.assistant}
-          className="fixed bottom-[9.5rem] right-6 z-50 flex max-h-[min(32rem,calc(100vh-12rem))] w-[min(22rem,calc(100vw-3rem))] flex-col overflow-hidden rounded-3xl border border-white/10 bg-night/95 shadow-[0_40px_100px_-50px_rgba(46,242,182,0.55)] backdrop-blur-xl"
+          className="fixed bottom-[5.5rem] left-6 z-50 flex max-h-[min(32rem,calc(100vh-8rem))] w-[min(22rem,calc(100vw-3rem))] flex-col overflow-hidden rounded-3xl border border-white/10 bg-night/95 shadow-[0_40px_100px_-50px_rgba(46,242,182,0.55)] backdrop-blur-xl"
         >
           <div className="flex items-start justify-between gap-3 border-b border-white/10 bg-white/[0.03] px-4 py-3">
             <div className="min-w-0">

@@ -124,7 +124,7 @@ function writeCache(key: string, reply: string, now: number) {
 }
 
 async function askGemini(messages: ChatMessage[], apiKey: string): Promise<string> {
-  const model = process.env.GEMINI_MODEL || "gemini-2.5-flash-lite";
+  const model = process.env.GEMINI_MODEL?.trim() || "gemini-3.5-flash-lite";
   const response = await fetch(
     `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`,
     {
@@ -142,7 +142,6 @@ async function askGemini(messages: ChatMessage[], apiKey: string): Promise<strin
         generationConfig: {
           temperature: 0.4,
           maxOutputTokens: MAX_OUTPUT_TOKENS,
-          thinkingConfig: { thinkingBudget: 0 },
         },
       }),
       signal: AbortSignal.timeout(15000),
@@ -217,7 +216,8 @@ export default async function handler(req: ApiRequest, res: ApiResponse) {
     const reply = await askGemini(messages, apiKey);
     if (cacheKey) writeCache(cacheKey, reply, now);
     res.status(200).json({ reply });
-  } catch {
+  } catch (error) {
+    console.error("Chat error", error instanceof Error ? error.message : error);
     res.status(502).json({ error: messagesText.upstream });
   }
 }
