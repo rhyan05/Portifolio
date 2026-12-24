@@ -1,4 +1,4 @@
-import { KNOWLEDGE } from "./knowledge";
+import { KNOWLEDGE } from "./knowledge.js";
 
 type Role = "user" | "assistant";
 
